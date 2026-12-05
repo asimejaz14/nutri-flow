@@ -393,6 +393,12 @@ def test_natural_language_parsing(user_client):
     assert "beef" in beef["food"]["name"].lower() and approx(beef["grams"], 150)
 
 
+def test_natural_language_bare_word_prefers_plain_food(user_client):
+    r = user_client.post("/api/parse", json={"text": "150g chicken"}).json()
+    item = r["items"][0]
+    assert item["food"]["name"].startswith("Chicken breast") and item["confidence"] == "high" and approx(item["grams"], 150)
+
+
 def test_natural_language_missing_quantity_and_unknown(user_client):
     r = user_client.post("/api/parse", json={"text": "biryani, a glass of milk, half a cup of rice, xylophone stew"}).json()
     biryani, milk, rice, unknown = r["items"]

@@ -1,6 +1,6 @@
 key|name|aliases|category|preparation|basis|kcal|protein|carbs|fat|fiber|sugar|sat_fat|sodium|density|servings|source|confidence
 chicken_breast_raw|Chicken breast, skinless (raw)|murgh breast;chicken fillet raw;raw chicken breast|poultry|raw|raw_weight|120|22.5|0|2.6|0|0|0.6|45||fillet:170*|usda_sr_legacy|reference
-chicken_breast_grilled|Chicken breast, skinless (grilled/roasted)|grilled chicken;chicken breast;roast chicken breast;grilled chicken breast|poultry|grilled|cooked_weight|165|31|0|3.6|0|0|1.0|74||fillet:120*|usda_sr_legacy|reference
+chicken_breast_grilled|Chicken breast, skinless (grilled/roasted)|chicken;grilled chicken;chicken breast;roast chicken breast;grilled chicken breast|poultry|grilled|cooked_weight|165|31|0|3.6|0|0|1.0|74||fillet:120*|usda_sr_legacy|reference
 chicken_breast_boiled|Chicken breast, skinless (boiled)|boiled chicken;ubli murgh;shredded chicken|poultry|boiled|cooked_weight|151|29|0|3.0|0|0|0.9|65||fillet:120*;cup shredded:140|usda_sr_legacy|reference
 chicken_thigh_raw|Chicken thigh, skinless (raw)|chicken leg meat raw|poultry|raw|raw_weight|121|19.7|0|4.1|0|0|1.0|95||thigh:110*|usda_sr_legacy|reference
 chicken_thigh_roasted|Chicken thigh, skinless (roasted)|chicken thigh;roast thigh|poultry|roasted|cooked_weight|209|26|0|10.9|0|0|3.0|88||thigh:85*|usda_sr_legacy|reference

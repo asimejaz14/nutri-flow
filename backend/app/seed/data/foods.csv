@@ -1,0 +1,313 @@
+key|name|aliases|category|preparation|basis|kcal|protein|carbs|fat|fiber|sugar|sat_fat|sodium|density|servings|source|confidence
+chicken_breast_raw|Chicken breast, skinless (raw)|murgh breast;chicken fillet raw;raw chicken breast|poultry|raw|raw_weight|120|22.5|0|2.6|0|0|0.6|45||fillet:170*|usda_sr_legacy|reference
+chicken_breast_grilled|Chicken breast, skinless (grilled/roasted)|grilled chicken;chicken breast;roast chicken breast;grilled chicken breast|poultry|grilled|cooked_weight|165|31|0|3.6|0|0|1.0|74||fillet:120*|usda_sr_legacy|reference
+chicken_breast_boiled|Chicken breast, skinless (boiled)|boiled chicken;ubli murgh;shredded chicken|poultry|boiled|cooked_weight|151|29|0|3.0|0|0|0.9|65||fillet:120*;cup shredded:140|usda_sr_legacy|reference
+chicken_thigh_raw|Chicken thigh, skinless (raw)|chicken leg meat raw|poultry|raw|raw_weight|121|19.7|0|4.1|0|0|1.0|95||thigh:110*|usda_sr_legacy|reference
+chicken_thigh_roasted|Chicken thigh, skinless (roasted)|chicken thigh;roast thigh|poultry|roasted|cooked_weight|209|26|0|10.9|0|0|3.0|88||thigh:85*|usda_sr_legacy|reference
+chicken_whole_raw|Chicken, meat and skin (raw)|whole chicken;murgh;chicken with skin|poultry|raw|raw_weight|215|18.6|0|15.1|0|0|4.3|70|||usda_sr_legacy|reference
+chicken_drumstick_roasted|Chicken drumstick, with skin (roasted)|drumstick;chicken leg piece|poultry|roasted|cooked_weight|216|27|0|11.2|0|0|3.1|90||piece:75*|usda_sr_legacy|reference
+chicken_mince_raw|Chicken mince (raw)|ground chicken;chicken qeema raw;chicken keema raw|poultry|raw|raw_weight|143|17.4|0|8.1|0|0|2.3|60|||usda_sr_legacy|reference
+chicken_liver_cooked|Chicken liver (cooked)|kaleji;chicken kaleji|poultry|boiled|cooked_weight|167|24.5|0.9|6.5|0|0|2.1|76|||usda_sr_legacy|reference
+turkey_breast_roasted|Turkey breast (roasted)|turkey|poultry|roasted|cooked_weight|135|30|0|1.0|0|0|0.3|50|||usda_sr_legacy|reference
+beef_mince_raw_80|Beef mince, 80% lean (raw)|ground beef;beef qeema raw;beef keema raw;minced beef|red-meat|raw|raw_weight|254|17.2|0|20|0|0|7.6|66|||usda_sr_legacy|reference
+beef_mince_raw_90|Beef mince, 90% lean (raw)|lean ground beef;lean beef mince|red-meat|raw|raw_weight|176|20|0|10|0|0|3.9|66|||usda_sr_legacy|reference
+beef_mince_cooked_85|Beef mince, 85% lean (pan-browned)|cooked ground beef;browned mince|red-meat|fried|cooked_weight|250|25.9|0|15.4|0|0|5.9|80|||usda_sr_legacy|reference
+beef_lean_raw|Beef, lean boneless (raw)|beef;gaye ka gosht;beef meat;boneless beef|red-meat|raw|raw_weight|136|22|0|5|0|0|1.9|60|||usda_sr_legacy|reference
+beef_lean_cooked|Beef, lean (boiled/braised)|cooked beef;boiled beef;ubla gosht|red-meat|boiled|cooked_weight|210|30|0|9.5|0|0|3.6|60|||usda_sr_legacy|reference
+beef_steak_grilled|Beef steak, sirloin lean (grilled)|steak;sirloin|red-meat|grilled|cooked_weight|180|29|0|7|0|0|2.7|60||steak:170*|usda_sr_legacy|reference
+beef_liver_fried|Beef liver (pan-fried)|beef kaleji;liver|red-meat|fried|cooked_weight|175|26.5|5.2|4.7|0|0|1.6|77|||usda_sr_legacy|reference
+mutton_goat_raw|Mutton, goat meat (raw)|mutton;bakra gosht;goat meat;bakre ka gosht|red-meat|raw|raw_weight|109|20.6|0|2.3|0|0|0.7|82|||usda_sr_legacy|reference
+mutton_goat_roasted|Mutton, goat meat (roasted)|cooked mutton;roast mutton|red-meat|roasted|cooked_weight|143|27.1|0|3.0|0|0|0.9|86|||usda_sr_legacy|reference
+lamb_leg_raw|Lamb leg, lean and fat (raw)|lamb;dumba;bhed ka gosht|red-meat|raw|raw_weight|230|17.9|0|16.6|0|0|7.3|60|||usda_sr_legacy|reference
+lamb_leg_roasted|Lamb leg, lean and fat (roasted)|roast lamb;lamb roast|red-meat|roasted|cooked_weight|258|25.6|0|16.5|0|0|6.9|66|||usda_sr_legacy|reference
+lamb_mince_raw|Lamb mince (raw)|ground lamb;mutton qeema raw;mutton keema raw|red-meat|raw|raw_weight|282|16.6|0|23.4|0|0|10.2|59|||usda_sr_legacy|reference
+rohu_raw|Rohu fish (raw)|rohu;rahu machli;rahu fish|fish-seafood|raw|raw_weight|83|16.6|0|1.4|0|0|||||ifct_2017|reference
+fish_fried_masala|Fried fish, masala battered|fried fish;tali machli;fish fry;lahori fish|fish-seafood|fried|prepared|220|20|6|13|0.5|0.3||||piece:80*|nutriloop_recipe_calc|estimate
+pomfret_raw|Pomfret (raw)|pomfret;paplet|fish-seafood|raw|raw_weight|92|18.5|0|2.0|0|0|||||ifct_2017|reference
+salmon_raw|Salmon, Atlantic farmed (raw)|salmon|fish-seafood|raw|raw_weight|208|20.4|0|13.4|0|0|3.1|59||fillet:170*|usda_sr_legacy|reference
+salmon_cooked|Salmon, Atlantic farmed (baked)|baked salmon;grilled salmon|fish-seafood|baked|cooked_weight|206|22.1|0|12.4|0|0|2.5|61||fillet:150*|usda_sr_legacy|reference
+tuna_canned_water|Tuna, canned in water (drained)|tuna;canned tuna|fish-seafood|as_sold|as_sold|116|25.5|0|0.8|0|0|0.2|247||can (drained):120*|usda_sr_legacy|reference
+tuna_canned_oil|Tuna, canned in oil (drained)|tuna in oil|fish-seafood|as_sold|as_sold|198|29.1|0|8.2|0|0|1.5|354||can (drained):120*|usda_sr_legacy|reference
+tilapia_cooked|Tilapia (baked)|tilapia|fish-seafood|baked|cooked_weight|128|26.2|0|2.7|0|0|0.9|56||fillet:87*|usda_sr_legacy|reference
+shrimp_cooked|Shrimp / prawns (cooked)|prawns;jhinga;shrimp|fish-seafood|boiled|cooked_weight|99|24|0.2|0.3|0|0|0.1|111|||usda_sr_legacy|reference
+cod_cooked|Cod (baked)|cod;white fish|fish-seafood|baked|cooked_weight|105|22.8|0|0.9|0|0|0.2|78||fillet:180*|usda_sr_legacy|reference
+sardines_canned|Sardines, canned in oil (drained)|sardines|fish-seafood|as_sold|as_sold|208|24.6|0|11.5|0|0|1.5|307||can (drained):92*|usda_sr_legacy|reference
+egg_whole_raw|Egg, whole (raw)|egg;eggs;anda;ande|eggs|raw|raw_weight|143|12.6|0.7|9.5|0|0.4|3.1|142||large egg:50*;medium egg:44|usda_sr_legacy|reference
+egg_whole_boiled|Egg, whole (hard-boiled)|boiled egg;ubla anda;hard boiled egg|eggs|boiled|cooked_weight|155|12.6|1.1|10.6|0|1.1|3.3|124||egg:50*|usda_sr_legacy|reference
+egg_fried|Egg, whole (fried)|fried egg;fry anda;sunny side up|eggs|fried|cooked_weight|196|13.6|0.8|14.8|0|0.4|4.3|207||egg:46*|usda_sr_legacy|reference
+egg_scrambled|Egg, scrambled (with milk and butter)|scrambled eggs;anda bhurji;bhurji|eggs|fried|prepared|148|10|1.6|11|0|1.4|3.3|145||serving (2 eggs):110*|usda_sr_legacy|reference
+egg_white_raw|Egg white (raw)|egg whites;albumen|eggs|raw|raw_weight|52|10.9|0.7|0.2|0|0.7|0|166||egg white:33*|usda_sr_legacy|reference
+egg_yolk_raw|Egg yolk (raw)|yolk;egg yolks|eggs|raw|raw_weight|322|15.9|3.6|26.5|0|0.6|9.6|48||yolk:17*|usda_sr_legacy|reference
+omelette_plain|Omelette, plain|omelette;omelet;anda omelette;khagina|eggs|fried|prepared|154|10.6|0.6|11.7|0|0.4|3.3|155||omelette (2 eggs):120*|usda_fndds|reference
+milk_whole|Milk, whole (3.25%)|milk;doodh;full cream milk;whole milk|dairy|as_sold|as_sold|61|3.2|4.8|3.3|0|4.8|1.9|43|1.03|glass:258*|usda_sr_legacy|reference
+milk_lowfat|Milk, low-fat (1%)|low fat milk;1% milk|dairy|as_sold|as_sold|42|3.4|5.0|1.0|0|5.0|0.6|44|1.03|glass:258*|usda_sr_legacy|reference
+milk_skim|Milk, skimmed|skim milk;nonfat milk;fat free milk|dairy|as_sold|as_sold|34|3.4|5.0|0.1|0|5.0|0.1|42|1.035|glass:259*|usda_sr_legacy|reference
+milk_buffalo|Milk, buffalo|buffalo milk;bhains ka doodh;bhains doodh|dairy|as_sold|as_sold|97|3.8|5.2|6.9|0|5.2|4.6|52|1.03|glass:258*|usda_sr_legacy|reference
+yogurt_plain_whole|Yogurt, plain whole milk|dahi;yogurt;curd;yoghurt|dairy|as_sold|as_sold|61|3.5|4.7|3.3|0|4.7|2.1|46|1.04|bowl:200*|usda_sr_legacy|reference
+yogurt_plain_lowfat|Yogurt, plain low-fat|low fat yogurt;low fat dahi|dairy|as_sold|as_sold|63|5.3|7.0|1.6|0|7.0|1.0|70|1.04|bowl:200*|usda_sr_legacy|reference
+greek_yogurt_nonfat|Greek yogurt, plain non-fat|greek yogurt;greek yoghurt;strained yogurt|dairy|as_sold|as_sold|59|10.2|3.6|0.4|0|3.2|0.1|36|1.05|pot:170*|usda_sr_legacy|reference
+greek_yogurt_whole|Greek yogurt, plain whole milk|full fat greek yogurt|dairy|as_sold|as_sold|97|9|4|5|0|4|2.4|35|1.05|pot:170*|usda_sr_legacy|reference
+raita|Raita (yogurt with cucumber and spices)|raita;raeta;cucumber raita|dairy|prepared|prepared|52|2.8|4.4|2.6|0.3|3.8||||bowl:150*|nutriloop_recipe_calc|estimate
+lassi_sweet|Lassi, sweet|meethi lassi;sweet lassi|beverages|prepared|prepared|75|2.4|11.5|2.2|0|11.5||||glass:300*|nutriloop_recipe_calc|estimate
+lassi_salted|Lassi, salted (namkeen)|namkeen lassi;salted lassi;chaach;chaas;buttermilk|beverages|prepared|prepared|38|1.9|2.6|2.2|0|2.6||||glass:300*|nutriloop_recipe_calc|estimate
+cheddar_cheese|Cheddar cheese|cheddar;cheese|dairy|as_sold|as_sold|403|24.9|1.3|33.1|0|0.5|21.1|621||slice:21*|usda_sr_legacy|reference
+mozzarella_part_skim|Mozzarella, part-skim|mozzarella|dairy|as_sold|as_sold|254|24.3|2.8|15.9|0|1.1|10.1|619||slice:28*|usda_sr_legacy|reference
+paneer|Paneer (cow milk)|paneer;indian cottage cheese|dairy|as_sold|as_sold|265|18.3|1.2|20.8|0|1.2|||||ifct_2017|reference
+cottage_cheese_lowfat|Cottage cheese, 2% fat|cottage cheese|dairy|as_sold|as_sold|81|10.5|4.8|2.3|0|4.0|1.3|308||cup:226*|usda_sr_legacy|reference
+cream_cheese|Cream cheese|cream cheese spread|dairy|as_sold|as_sold|342|5.9|4.1|34.2|0|3.2|19.3|321||tbsp:14.5*|usda_sr_legacy|reference
+butter_salted|Butter, salted|butter;makhan;makkhan|oils-fats|as_sold|as_sold|717|0.9|0.1|81.1|0|0.1|51.4|643||tbsp:14.2*;tsp:4.7|usda_sr_legacy|reference
+ghee|Ghee (clarified butter)|desi ghee;clarified butter;ghee|oils-fats|as_sold|as_sold|876|0.3|0|99.5|0|0|61.9|2||tbsp:13*;tsp:4.3|usda_sr_legacy|reference
+cream_heavy|Cream, heavy|fresh cream;malai;cream|dairy|as_sold|as_sold|340|2.8|2.7|36|0|2.9|23|27|1.0||usda_sr_legacy|reference
+khoa|Khoa (dried whole milk)|khoya;khoa;mawa|dairy|prepared|as_sold|421|14.6|20.5|31.2|0|20.5|||||ifct_2017|reference
+ice_cream_vanilla|Ice cream, vanilla|ice cream;vanilla ice cream|sweets-snacks|as_sold|as_sold|207|3.5|23.6|11|0.7|21.2|6.8|80||scoop:66*|usda_sr_legacy|reference
+masoor_dal_dry|Masoor dal, red lentils (dry)|red lentils;masoor;masoor dal dry;lentils dry|legumes|raw|raw_weight|358|24.6|63.1|2.2|10.8|2.0|0.3|6|||usda_sr_legacy|reference
+lentils_boiled|Lentils (boiled, unsalted)|boiled lentils;plain lentils|legumes|boiled|cooked_weight|116|9.0|20.1|0.4|7.9|1.8|0.1|2||cup:198*|usda_sr_legacy|reference
+daal_generic|Daal, home-style (lentil curry)|daal;dal;dhal;lentil curry;dal fry;daal fry|south-asian-dishes|prepared|prepared|120|6.5|15.5|4|4|1.2||||bowl:250*;cup:200|nutriloop_recipe_calc|estimate
+daal_masoor|Masoor daal (cooked with tarka)|masoor ki daal;masoor daal;red lentil curry|south-asian-dishes|prepared|prepared|120|6.5|15|4.5|4|1.2||||bowl:250*;cup:200|nutriloop_recipe_calc|estimate
+mash_dal_dry|Mash dal, urad (dry, split)|urad dal;mash daal dry;black gram|legumes|raw|raw_weight|341|25.2|59|1.6|18.3|0.5|0.1|38|||usda_sr_legacy|reference
+daal_mash|Mash daal (cooked)|mash ki daal;daal mash;urad daal|south-asian-dishes|prepared|prepared|140|7|15|6|4|0.8||||bowl:250*|nutriloop_recipe_calc|estimate
+chana_dal_dry|Chana dal, split bengal gram (dry)|chana daal dry;split chickpeas;bengal gram|legumes|raw|raw_weight|350|20.8|59.8|5.3|13.5|5.0|||||ifct_2017|reference
+daal_chana|Chana daal (cooked)|chanay ki daal;chana daal;daal chana|south-asian-dishes|prepared|prepared|132|6.8|17|4.6|4.5|1.5||||bowl:250*|nutriloop_recipe_calc|estimate
+moong_dal_dry|Moong dal, split yellow (dry)|moong daal dry;mung dal;yellow lentils|legumes|raw|raw_weight|348|24.5|59.9|1.2|8.2|3.0|||||ifct_2017|reference
+daal_moong|Moong daal (cooked)|moong ki daal;moong daal;mung daal|south-asian-dishes|prepared|prepared|105|6|14|3|2.5|1.0||||bowl:250*|nutriloop_recipe_calc|estimate
+moong_whole_boiled|Mung beans, whole (boiled)|sabut moong;whole moong;mung beans|legumes|boiled|cooked_weight|105|7.0|19.2|0.4|7.6|2.0|0.1|2||cup:202*|usda_sr_legacy|reference
+dal_makhani|Daal makhani (black lentils with butter/cream)|dal makhani;daal makhni|south-asian-dishes|prepared|prepared|145|6|14|7.5|4|1.5||||bowl:250*|nutriloop_recipe_calc|estimate
+chickpeas_dry|Chickpeas, kabuli chana (dry)|kabuli chana;chickpeas dry;garbanzo dry;safed chana|legumes|raw|raw_weight|378|20.5|62.9|6.0|12.2|10.7|0.6|24|||usda_sr_legacy|reference
+chickpeas_boiled|Chickpeas (boiled)|boiled chana;chickpeas;garbanzo beans;ubley chanay|legumes|boiled|cooked_weight|164|8.9|27.4|2.6|7.6|4.8|0.3|7||cup:164*|usda_sr_legacy|reference
+chana_masala|Cholay, chickpea curry|cholay;chole;channay;chana masala;chickpea curry;cholay salan|south-asian-dishes|prepared|prepared|145|6.5|18|6|5.5|2.5||||bowl:250*;plate:200|nutriloop_recipe_calc|estimate
+kala_chana_boiled|Black chickpeas, kala chana (boiled)|kala chana;black chana;desi chana|legumes|boiled|cooked_weight|145|8.5|25|2.5|8|2.0||||cup:165*|ifct_2017|estimate
+lobia_dry|Lobia, black-eyed beans (dry)|black eyed peas dry;lobiya dry|legumes|raw|raw_weight|336|23.5|60|1.3|10.6|6.9|0.3|16|||usda_sr_legacy|reference
+lobia_boiled|Lobia, black-eyed beans (boiled)|boiled lobia;black eyed peas|legumes|boiled|cooked_weight|116|7.7|20.8|0.5|6.5|3.3|0.1|4||cup:172*|usda_sr_legacy|reference
+lobia_curry|Lobia curry|lobia;lobiya;lobia salan;lobia masala|south-asian-dishes|prepared|prepared|130|6.2|17|4.5|5|1.8||||bowl:250*|nutriloop_recipe_calc|estimate
+rajma_boiled|Kidney beans, rajma (boiled)|kidney beans;red beans|legumes|boiled|cooked_weight|127|8.7|22.8|0.5|6.4|0.3|0.1|2||cup:177*|usda_sr_legacy|reference
+rajma_curry|Rajma curry|rajma;rajmah;rajma masala|south-asian-dishes|prepared|prepared|125|6|17|4|5.5|1.5||||bowl:250*|nutriloop_recipe_calc|estimate
+soybeans_boiled|Soybeans (boiled)|soybeans;soya beans|legumes|boiled|cooked_weight|172|18.2|8.4|9.0|6.0|3.0|1.3|1||cup:172*|usda_sr_legacy|reference
+tofu_firm|Tofu, firm|tofu;bean curd|legumes|as_sold|as_sold|144|17.3|2.8|8.7|2.3|0.6|1.3|14|||usda_sr_legacy|reference
+haleem|Haleem|haleem;daleem;khichra|south-asian-dishes|prepared|prepared|158|10|13|7.5|2.5|1.0||||bowl:250*|nutriloop_recipe_calc|estimate
+rice_basmati_raw|Rice, white basmati (uncooked)|basmati rice;chawal uncooked;rice raw;kachay chawal|grains|raw|raw_weight|356|8.1|77.7|0.6|1.0|0.2|0.2|1||cup:185*|usda_sr_legacy|reference
+rice_white_cooked|Rice, white long-grain (boiled)|rice;chawal;boiled rice;plain rice;steamed rice;ublay chawal;white rice|grains|boiled|cooked_weight|130|2.7|28.2|0.3|0.4|0.1|0.1|1||cup:158*;plate:300;bowl:200|usda_sr_legacy|reference
+rice_brown_raw|Rice, brown long-grain (uncooked)|brown rice raw|grains|raw|raw_weight|370|7.9|77.2|2.9|3.5|0.9|0.6|7||cup:185*|usda_sr_legacy|reference
+rice_brown_cooked|Rice, brown long-grain (boiled)|brown rice|grains|boiled|cooked_weight|123|2.7|25.6|1.0|1.6|0.2|0.3|4||cup:195*|usda_sr_legacy|reference
+biryani_chicken|Chicken biryani|biryani;chicken biryani;biriyani;sindhi biryani|south-asian-dishes|prepared|prepared|170|8.5|21|6|1|0.8||||plate:350*;cup:200|nutriloop_recipe_calc|estimate
+biryani_beef|Beef biryani|beef biryani|south-asian-dishes|prepared|prepared|180|9|21|6.8|1|0.8||||plate:350*|nutriloop_recipe_calc|estimate
+pulao_chicken|Chicken pulao (yakhni pulao)|pulao;yakhni pulao;chicken pulao;pilau|south-asian-dishes|prepared|prepared|160|7.5|21|5.2|0.8|0.6||||plate:350*;cup:200|nutriloop_recipe_calc|estimate
+pulao_matar|Matar pulao (pea pulao)|matar pulao;vegetable pulao;veg pulao|south-asian-dishes|prepared|prepared|150|3.5|24|4.5|1.5|1.0||||plate:300*|nutriloop_recipe_calc|estimate
+khichdi|Khichdi (rice and lentils)|khichri;khichdi|south-asian-dishes|prepared|prepared|125|4.5|19|3.5|2|0.6||||bowl:250*|nutriloop_recipe_calc|estimate
+oats_rolled|Oats, rolled (dry)|oats;oatmeal dry;jai;porridge oats|cereals|raw|raw_weight|379|13.2|67.7|6.5|10.1|1.0|1.1|6||cup:81*;tbsp:5|usda_sr_legacy|reference
+oatmeal_cooked|Oatmeal / porridge (cooked with water)|porridge;oatmeal;daliya oats|cereals|boiled|cooked_weight|71|2.5|12|1.5|1.7|0.3|0.3|4||bowl:240*|usda_sr_legacy|reference
+atta_whole_wheat|Whole-wheat flour (atta)|atta;chakki atta;whole wheat flour;gandum ka atta|grains|raw|raw_weight|340|13.2|72|2.5|10.7|0.4|0.4|2|0.53|cup:120*|usda_sr_legacy|reference
+maida_white_flour|White flour (maida)|maida;all purpose flour;plain flour;white flour|grains|raw|raw_weight|364|10.3|76.3|1.0|2.7|0.3|0.2|2|0.53|cup:125*|usda_sr_legacy|reference
+semolina|Semolina (sooji)|sooji;suji;rava;semolina|grains|raw|raw_weight|360|12.7|72.8|1.1|3.9|0|0.2|1||cup:167*|usda_sr_legacy|reference
+quinoa_cooked|Quinoa (cooked)|quinoa|grains|boiled|cooked_weight|120|4.4|21.3|1.9|2.8|0.9|0.2|7||cup:185*|usda_sr_legacy|reference
+couscous_cooked|Couscous (cooked)|couscous|grains|boiled|cooked_weight|112|3.8|23.2|0.2|1.4|0.1|0|5||cup:157*|usda_sr_legacy|reference
+barley_cooked|Barley, pearled (cooked)|barley;jau|grains|boiled|cooked_weight|123|2.3|28.2|0.4|3.8|0.3|0.1|3||cup:157*|usda_sr_legacy|reference
+makki_atta|Corn flour, maize (makki ka atta)|makki ka atta;makai atta;maize flour;cornmeal|grains|raw|raw_weight|361|6.9|76.9|3.9|7.3|0.6|0.5|5|||usda_sr_legacy|reference
+bulgur_cooked|Broken wheat, daliya (cooked)|daliya;bulgur;cracked wheat|grains|boiled|cooked_weight|83|3.1|18.6|0.2|4.5|0.1|0|5||cup:182*|usda_sr_legacy|reference
+roti_whole_wheat|Roti / chapati, whole wheat (no fat)|roti;chapati;chapatti;phulka;tawa roti;chapatis;rotis;sukhi roti|breads|baked|cooked_weight|264|9.4|55|1.9|8.5|1.5||||piece:40*;small piece:30;large piece:60|nutriloop_recipe_calc|estimate
+chapati_with_ghee|Chapati with ghee/butter|ghee wali roti;buttered chapati;chupri roti;chopri roti|breads|baked|cooked_weight|320|8.6|49|9.5|7.5|1.3||||piece:45*|nutriloop_recipe_calc|estimate
+tandoori_roti|Tandoori roti|tandoori roti;tandoor roti;khamiri roti|breads|baked|cooked_weight|270|9|55|1.5|6|2.0||||piece:95*|nutriloop_recipe_calc|estimate
+naan_plain|Naan, plain|naan;nan;tandoori naan|breads|baked|cooked_weight|305|9.0|50.5|7.4|2.2|3.0|1.6|470||piece:90*|usda_fndds|reference
+roghni_naan|Roghni naan|roghni naan;roghani naan;kulcha|breads|baked|cooked_weight|330|8.5|50|10.5|2|3.5||||piece:110*|nutriloop_recipe_calc|estimate
+paratha_plain|Paratha, plain (whole wheat with oil/ghee)|paratha;parantha;plain paratha;laccha paratha|breads|fried|cooked_weight|320|7.8|46|12.5|6.5|1.5||||piece:80*|usda_fndds|estimate
+aloo_paratha|Aloo paratha (potato-stuffed)|aloo paratha;aaloo paratha;potato paratha|breads|fried|cooked_weight|245|5.5|34|10|4|1.5||||piece:150*|nutriloop_recipe_calc|estimate
+puri|Puri (deep-fried)|poori;puri;halwa puri bread|breads|fried|cooked_weight|337|7.5|45|15|4|1.5||||piece:30*|nutriloop_recipe_calc|estimate
+bread_white|Bread, white sandwich|white bread;double roti;sandwich bread;bread|breads|baked|as_sold|266|7.6|49.4|3.3|2.7|5.7|0.7|490||slice:28*|usda_sr_legacy|reference
+bread_whole_wheat|Bread, whole-wheat|brown bread;whole wheat bread;wholemeal bread|breads|baked|as_sold|252|12.4|42.7|3.5|6.0|4.4|0.7|450||slice:32*|usda_sr_legacy|reference
+bun_burger|Burger bun|bun;hamburger bun|breads|baked|as_sold|279|9.4|49.4|3.8|2.1|6.0|0.9|470||piece:45*|usda_sr_legacy|reference
+pita_bread|Pita bread, white|pita;pitta;khubz|breads|baked|as_sold|275|9.1|55.7|1.2|2.2|1.3|0.2|536||piece:60*|usda_sr_legacy|reference
+tortilla_flour|Tortilla, wheat flour|tortilla;wrap;flour tortilla|breads|baked|as_sold|304|8.1|49.8|8.0|3.5|2.5|2.0|740||piece:45*|usda_sr_legacy|reference
+rusk|Rusk (papay)|papay;rusk;cake rusk;toast biscuit|breads|baked|as_sold|404|10|72|9|2.5|18||||piece:15*|label_typical|estimate
+cornflakes|Corn flakes|cornflakes;corn flakes cereal|cereals|as_sold|as_sold|357|7.5|84|0.4|3.3|9.5|0.1|729||bowl:30*|label_typical|estimate
+muesli|Muesli|muesli|cereals|as_sold|as_sold|350|10|66|6.5|7.5|22||||serving:45*|label_typical|estimate
+granola|Granola|granola|cereals|as_sold|as_sold|465|10|64|20|7|25||||serving:50*|label_typical|estimate
+pasta_dry|Pasta, dry|pasta;spaghetti dry;macaroni dry;penne dry|pasta-noodles|raw|raw_weight|371|13|74.7|1.5|3.2|2.7|0.3|6||serving:75*|usda_sr_legacy|reference
+pasta_cooked|Pasta (boiled)|spaghetti;macaroni;penne;boiled pasta|pasta-noodles|boiled|cooked_weight|158|5.8|30.9|0.9|1.8|0.6|0.2|1||cup:140*;plate:250|usda_sr_legacy|reference
+egg_noodles_cooked|Egg noodles (boiled)|noodles;egg noodles|pasta-noodles|boiled|cooked_weight|138|4.5|25.2|2.1|1.2|0.4|0.4|5||cup:160*|usda_sr_legacy|reference
+instant_noodles_dry|Instant noodles (dry, as sold)|instant noodles;cup noodles;ramen packet|packaged|as_sold|as_sold|448|9.5|62|17.5|2.4|2.0|8.0|1200||packet:70*|label_typical|estimate
+potato_raw|Potato (raw)|aloo;aaloo;potato;potatoes|vegetables|raw|raw_weight|77|2.0|17.5|0.1|2.2|0.8|0|6||medium potato:170*|usda_sr_legacy|reference
+potato_boiled|Potato (boiled, peeled)|boiled potato;ubley aloo;boiled aloo|vegetables|boiled|cooked_weight|87|1.9|20.1|0.1|1.8|0.9|0|4||medium potato:150*|usda_sr_legacy|reference
+french_fries|French fries (fast food)|fries;french fries;finger chips|vegetables|fried|as_sold|312|3.4|41.4|14.7|3.8|0.3|2.3|210||medium serving:117*;small serving:71|usda_sr_legacy|reference
+aloo_sabzi|Aloo sabzi (potato curry)|aloo ki sabzi;aloo curry;aloo bhujia;aloo tarkari|south-asian-dishes|prepared|prepared|118|2|15|6|2|1.2||||bowl:200*|nutriloop_recipe_calc|estimate
+sweet_potato_baked|Sweet potato (baked)|sweet potato;shakarkandi|vegetables|baked|cooked_weight|90|2.0|20.7|0.2|3.3|6.5|0|36||medium:114*|usda_sr_legacy|reference
+onion_raw|Onion (raw)|pyaz;piyaz;onion;onions|vegetables|raw|raw_weight|40|1.1|9.3|0.1|1.7|4.2|0|4||medium onion:110*|usda_sr_legacy|reference
+tomato_raw|Tomato (raw)|tamatar;tomato;tomatoes|vegetables|raw|raw_weight|18|0.9|3.9|0.2|1.2|2.6|0|5||medium tomato:123*|usda_sr_legacy|reference
+cucumber_raw|Cucumber (raw)|kheera;khira;cucumber|vegetables|raw|raw_weight|15|0.7|3.6|0.1|0.5|1.7|0|2||cucumber:200*|usda_sr_legacy|reference
+carrot_raw|Carrot (raw)|gajar;carrot;carrots|vegetables|raw|raw_weight|41|0.9|9.6|0.2|2.8|4.7|0|69||medium carrot:61*|usda_sr_legacy|reference
+spinach_raw|Spinach (raw)|palak;spinach|vegetables|raw|raw_weight|23|2.9|3.6|0.4|2.2|0.4|0.1|79||cup:30*|usda_sr_legacy|reference
+spinach_boiled|Spinach (boiled)|boiled spinach;cooked palak|vegetables|boiled|cooked_weight|23|3.0|3.8|0.3|2.4|0.4|0|70||cup:180*|usda_sr_legacy|reference
+palak_saag|Palak saag (cooked spinach curry)|saag;palak saag;palak ka saag|south-asian-dishes|prepared|prepared|88|3|6|6|3|1.5||||bowl:200*|nutriloop_recipe_calc|estimate
+sarson_ka_saag|Sarson ka saag (mustard greens)|sarson ka saag;sarson saag|south-asian-dishes|prepared|prepared|95|3|7|6.5|3.5|1.5||||bowl:200*|nutriloop_recipe_calc|estimate
+palak_paneer|Palak paneer|palak paneer;saag paneer|south-asian-dishes|prepared|prepared|150|7|5|11|2|1.5||||bowl:200*|nutriloop_recipe_calc|estimate
+cauliflower_raw|Cauliflower (raw)|gobi;phool gobi;cauliflower|vegetables|raw|raw_weight|25|1.9|5.0|0.3|2.0|1.9|0.1|30||cup:107*|usda_sr_legacy|reference
+aloo_gobi|Aloo gobi|aloo gobi;aloo gobhi;gobi aloo|south-asian-dishes|prepared|prepared|95|2.2|10|5.2|2.5|2.0||||bowl:200*|nutriloop_recipe_calc|estimate
+cabbage_raw|Cabbage (raw)|band gobi;bandh gobi;cabbage|vegetables|raw|raw_weight|25|1.3|5.8|0.1|2.5|3.2|0|18||cup shredded:70*|usda_sr_legacy|reference
+okra_raw|Okra (raw)|bhindi;lady finger;okra;ladyfinger|vegetables|raw|raw_weight|33|1.9|7.5|0.2|3.2|1.5|0|7||cup:100*|usda_sr_legacy|reference
+bhindi_masala|Bhindi masala (okra curry)|bhindi masala;bhindi sabzi;fried bhindi|south-asian-dishes|prepared|prepared|108|2.2|8.5|7.5|3.5|2.0||||bowl:200*|nutriloop_recipe_calc|estimate
+eggplant_raw|Eggplant (raw)|baingan;brinjal;aubergine;eggplant|vegetables|raw|raw_weight|25|1.0|5.9|0.2|3.0|3.5|0|2||medium:450*|usda_sr_legacy|reference
+baingan_bharta|Baingan bharta|baingan bharta;bharta;baingan ka bharta|south-asian-dishes|prepared|prepared|100|2|8|7|3|3.5||||bowl:200*|nutriloop_recipe_calc|estimate
+karela_raw|Bitter gourd, karela (raw)|karela;bitter gourd;bitter melon|vegetables|raw|raw_weight|17|1.0|3.7|0.2|2.8|1.0|0|5|||usda_sr_legacy|reference
+lauki_raw|Bottle gourd, lauki (raw)|lauki;ghiya;bottle gourd;doodhi|vegetables|raw|raw_weight|14|0.6|3.4|0|0.5|1.5|0|2|||usda_sr_legacy|reference
+lauki_curry|Lauki / ghiya curry|lauki ki sabzi;ghiya ki sabzi;lauki curry;kaddu ki sabzi|south-asian-dishes|prepared|prepared|65|1.2|5|4.5|1|2.0||||bowl:200*|nutriloop_recipe_calc|estimate
+peas_raw|Green peas (raw)|matar;mattar;green peas;peas|vegetables|raw|raw_weight|81|5.4|14.5|0.4|5.1|5.7|0.1|5||cup:145*|usda_sr_legacy|reference
+peas_boiled|Green peas (boiled)|boiled peas;boiled matar|vegetables|boiled|cooked_weight|84|5.4|15.6|0.2|5.5|5.9|0|3||cup:160*|usda_sr_legacy|reference
+aloo_matar|Aloo matar|aloo matar;matar aloo;aloo mattar|south-asian-dishes|prepared|prepared|110|3|12.5|5.5|3|2.5||||bowl:200*|nutriloop_recipe_calc|estimate
+green_beans_raw|Green beans (raw)|green beans;french beans;phali|vegetables|raw|raw_weight|31|1.8|7.0|0.2|2.7|3.3|0|6||cup:100*|usda_sr_legacy|reference
+bell_pepper_raw|Bell pepper, green (raw)|shimla mirch;capsicum;bell pepper|vegetables|raw|raw_weight|20|0.9|4.6|0.2|1.7|2.4|0|3||medium:120*|usda_sr_legacy|reference
+broccoli_raw|Broccoli (raw)|broccoli|vegetables|raw|raw_weight|34|2.8|6.6|0.4|2.6|1.7|0|33||cup:91*|usda_sr_legacy|reference
+broccoli_steamed|Broccoli (steamed)|steamed broccoli;cooked broccoli|vegetables|steamed|cooked_weight|35|2.4|7.2|0.4|3.3|1.4|0.1|41||cup:156*|usda_sr_legacy|reference
+lettuce_raw|Lettuce, romaine (raw)|lettuce;salad leaves;romaine|vegetables|raw|raw_weight|17|1.2|3.3|0.3|2.1|1.2|0|8||cup:47*|usda_sr_legacy|reference
+mushroom_raw|Mushrooms, white (raw)|mushroom;mushrooms;khumbi|vegetables|raw|raw_weight|22|3.1|3.3|0.3|1.0|2.0|0|5||cup:70*|usda_sr_legacy|reference
+corn_sweet_boiled|Sweet corn (boiled)|sweet corn;corn;bhutta;makai|vegetables|boiled|cooked_weight|96|3.4|21|1.5|2.4|4.5|0.2|1||cob:100*|usda_sr_legacy|reference
+garlic_raw|Garlic (raw)|lehsan;lahsun;garlic|vegetables|raw|raw_weight|149|6.4|33.1|0.5|2.1|1.0|0.1|17||clove:3*|usda_sr_legacy|reference
+ginger_raw|Ginger (raw)|adrak;ginger|vegetables|raw|raw_weight|80|1.8|17.8|0.8|2.0|1.7|0.2|13||tsp:2*|usda_sr_legacy|reference
+green_chili|Green chili (raw)|hari mirch;green chilli;green chili|vegetables|raw|raw_weight|40|2.0|9.5|0.2|1.5|5.1|0|7||piece:5*|usda_sr_legacy|reference
+coriander_leaves|Coriander leaves (raw)|dhania;cilantro;hara dhania|vegetables|raw|raw_weight|23|2.1|3.7|0.5|2.8|0.9|0|46||tbsp:1*|usda_sr_legacy|reference
+mint_leaves|Mint leaves (raw)|podina;pudina;mint|vegetables|raw|raw_weight|70|3.8|14.9|0.9|8.0|0|0.2|31||tbsp:1.6*|usda_sr_legacy|reference
+turnip_raw|Turnip (raw)|shalgam;turnip|vegetables|raw|raw_weight|28|0.9|6.4|0.1|1.8|3.8|0|67||medium:122*|usda_sr_legacy|reference
+radish_raw|Radish, white (raw)|mooli;muli;radish;daikon|vegetables|raw|raw_weight|18|0.6|4.1|0.1|1.6|2.5|0|21||medium:200*|usda_sr_legacy|reference
+pumpkin_raw|Pumpkin (raw)|kaddu;pumpkin;halwa kaddu|vegetables|raw|raw_weight|26|1.0|6.5|0.1|0.5|2.8|0.1|1||cup:116*|usda_sr_legacy|reference
+mix_sabzi|Mixed vegetable curry (mix sabzi)|mix sabzi;mixed vegetables;mix vegetable;sabzi;tarkari|south-asian-dishes|prepared|prepared|90|2.5|9|5|3|2.5||||bowl:200*|nutriloop_recipe_calc|estimate
+kachumber_salad|Kachumber salad (tomato, onion, cucumber)|salad;kachumber;kachumar;green salad|vegetables|raw|prepared|22|0.9|4.8|0.1|1.2|2.8||||bowl:150*|nutriloop_recipe_calc|estimate
+apple_raw|Apple (raw, with skin)|saib;seb;apple;apples|fruits|raw|raw_weight|52|0.3|13.8|0.2|2.4|10.4|0|1||medium apple:182*|usda_sr_legacy|reference
+banana_raw|Banana (raw)|kela;banana;bananas|fruits|raw|raw_weight|89|1.1|22.8|0.3|2.6|12.2|0.1|1||medium banana:118*|usda_sr_legacy|reference
+orange_raw|Orange (raw)|malta;orange;oranges|fruits|raw|raw_weight|47|0.9|11.8|0.1|2.4|9.4|0|0||medium orange:131*|usda_sr_legacy|reference
+kinnow_raw|Kinnow / mandarin (raw)|kinnow;kinu;mandarin;tangerine|fruits|raw|raw_weight|53|0.8|13.3|0.3|1.8|10.6|0|2||medium:88*|usda_sr_legacy|reference
+mango_raw|Mango (raw)|aam;mango;mangoes|fruits|raw|raw_weight|60|0.8|15|0.4|1.6|13.7|0.1|1||medium mango (flesh):200*;cup:165|usda_sr_legacy|reference
+guava_raw|Guava (raw)|amrood;amrud;guava|fruits|raw|raw_weight|68|2.6|14.3|1.0|5.4|8.9|0.3|2||medium:100*|usda_sr_legacy|reference
+papaya_raw|Papaya (raw)|papita;papaya|fruits|raw|raw_weight|43|0.5|10.8|0.3|1.7|7.8|0.1|8||cup:145*|usda_sr_legacy|reference
+watermelon_raw|Watermelon (raw)|tarbooz;tarbuz;watermelon|fruits|raw|raw_weight|30|0.6|7.6|0.2|0.4|6.2|0|1||cup:152*;slice:280|usda_sr_legacy|reference
+cantaloupe_raw|Melon, cantaloupe (raw)|kharbooza;kharbuza;melon;cantaloupe;garma|fruits|raw|raw_weight|34|0.8|8.2|0.2|0.9|7.9|0|16||cup:160*|usda_sr_legacy|reference
+grapes_raw|Grapes (raw)|angoor;grapes|fruits|raw|raw_weight|69|0.7|18.1|0.2|0.9|15.5|0.1|2||cup:151*|usda_sr_legacy|reference
+pomegranate_raw|Pomegranate seeds (raw)|anaar;anar;pomegranate|fruits|raw|raw_weight|83|1.7|18.7|1.2|4.0|13.7|0.1|3||cup:174*|usda_sr_legacy|reference
+dates_dried|Dates, dried (khajoor)|khajoor;khajur;dates;date|fruits|dried|as_sold|282|2.5|75|0.4|8|63|0|2||piece:8*|usda_sr_legacy|reference
+strawberries_raw|Strawberries (raw)|strawberry;strawberries|fruits|raw|raw_weight|32|0.7|7.7|0.3|2.0|4.9|0|1||cup:152*|usda_sr_legacy|reference
+pear_raw|Pear (raw)|nashpati;nashpaati;pear|fruits|raw|raw_weight|57|0.4|15.2|0.1|3.1|9.8|0|1||medium:178*|usda_sr_legacy|reference
+peach_raw|Peach (raw)|aaru;aru;peach|fruits|raw|raw_weight|39|0.9|9.5|0.3|1.5|8.4|0|0||medium:150*|usda_sr_legacy|reference
+apricot_raw|Apricot (raw)|khubani;khurmani;apricot|fruits|raw|raw_weight|48|1.4|11.1|0.4|2.0|9.2|0|1||piece:35*|usda_sr_legacy|reference
+plum_raw|Plum (raw)|aloo bukhara;alubukhara;plum|fruits|raw|raw_weight|46|0.7|11.4|0.3|1.4|9.9|0|0||piece:66*|usda_sr_legacy|reference
+pineapple_raw|Pineapple (raw)|ananas;pineapple|fruits|raw|raw_weight|50|0.5|13.1|0.1|1.4|9.9|0|1||cup:165*|usda_sr_legacy|reference
+avocado_raw|Avocado (raw)|avocado;butter fruit|fruits|raw|raw_weight|160|2.0|8.5|14.7|6.7|0.7|2.1|7||half:68*|usda_sr_legacy|reference
+lemon_raw|Lemon (raw)|nimbu;lemon;lime|fruits|raw|raw_weight|29|1.1|9.3|0.3|2.8|2.5|0|2||piece:58*|usda_sr_legacy|reference
+coconut_fresh|Coconut, fresh meat|nariyal;coconut;khopra|fruits|raw|raw_weight|354|3.3|15.2|33.5|9.0|6.2|29.7|20||cup shredded:80*|usda_sr_legacy|reference
+raisins|Raisins (kishmish)|kishmish;raisins;sultanas|fruits|dried|as_sold|299|3.1|79.2|0.5|3.7|59.2|0.1|11||tbsp:9*|usda_sr_legacy|reference
+figs_dried|Figs, dried (anjeer)|anjeer;anjir;dried figs|fruits|dried|as_sold|249|3.3|63.9|0.9|9.8|47.9|0.1|10||piece:8*|usda_sr_legacy|reference
+chikoo_raw|Chikoo / sapodilla (raw)|chikoo;chiku;sapodilla|fruits|raw|raw_weight|83|0.4|20|1.1|5.3|0|0.2|12||piece:170*|usda_sr_legacy|reference
+lychee_raw|Lychee (raw)|lychee;litchi|fruits|raw|raw_weight|66|0.8|16.5|0.4|1.3|15.2|0.1|1||piece:10*|usda_sr_legacy|reference
+fruit_chaat|Fruit chaat|fruit chaat;fruit salad|fruits|prepared|prepared|70|0.8|17|0.3|2|13||||bowl:200*|nutriloop_recipe_calc|estimate
+almonds|Almonds|badam;almonds;almond|nuts-seeds|raw|raw_weight|579|21.2|21.6|49.9|12.5|4.4|3.8|1||handful:28*;piece:1.2|usda_sr_legacy|reference
+walnuts|Walnuts|akhrot;walnuts;walnut|nuts-seeds|raw|raw_weight|654|15.2|13.7|65.2|6.7|2.6|6.1|2||handful:28*;half:2.5|usda_sr_legacy|reference
+cashews|Cashews|kaju;cashew;cashews|nuts-seeds|raw|raw_weight|553|18.2|30.2|43.9|3.3|5.9|7.8|12||handful:28*|usda_sr_legacy|reference
+pistachios|Pistachios|pista;pistachio;pistachios|nuts-seeds|raw|raw_weight|560|20.2|27.2|45.3|10.6|7.7|5.9|1||handful:28*|usda_sr_legacy|reference
+peanuts_raw|Peanuts (raw)|moongphali;mungphali;peanuts;groundnuts|nuts-seeds|raw|raw_weight|567|25.8|16.1|49.2|8.5|4.7|6.3|18||handful:28*|usda_sr_legacy|reference
+peanuts_roasted|Peanuts, dry-roasted|roasted peanuts;salted peanuts|nuts-seeds|roasted|as_sold|585|24.4|21.3|49.7|8.0|4.9|6.9|6||handful:28*|usda_sr_legacy|reference
+peanut_butter|Peanut butter, smooth|peanut butter|nuts-seeds|as_sold|as_sold|588|25.1|20|50.4|6.0|9.2|10.3|459||tbsp:16*|usda_sr_legacy|reference
+chia_seeds|Chia seeds|chia;chia seeds|nuts-seeds|dried|as_sold|486|16.5|42.1|30.7|34.4|0|3.3|16||tbsp:12*|usda_sr_legacy|reference
+flaxseeds|Flaxseeds|alsi;flaxseed;linseed|nuts-seeds|dried|as_sold|534|18.3|28.9|42.2|27.3|1.6|3.7|30||tbsp:10*|usda_sr_legacy|reference
+sunflower_seeds|Sunflower seeds|sunflower seeds|nuts-seeds|dried|as_sold|584|20.8|20|51.5|8.6|2.6|4.5|9||tbsp:9*|usda_sr_legacy|reference
+pumpkin_seeds|Pumpkin seeds|kaddu ke beej;pumpkin seeds;pepitas|nuts-seeds|dried|as_sold|559|30.2|10.7|49|6.0|1.4|8.7|7||tbsp:9*|usda_sr_legacy|reference
+sesame_seeds|Sesame seeds|til;sesame|nuts-seeds|dried|as_sold|573|17.7|23.4|49.7|11.8|0.3|7.0|11||tbsp:9*|usda_sr_legacy|reference
+coconut_desiccated|Coconut, desiccated|desiccated coconut;dried coconut;khopra powder|nuts-seeds|dried|as_sold|660|6.9|23.7|64.5|16.3|7.4|57.2|37||tbsp:5*|usda_sr_legacy|reference
+pine_nuts|Pine nuts (chilgoza)|chilgoza;pine nuts|nuts-seeds|raw|raw_weight|673|13.7|13.1|68.4|3.7|3.6|4.9|2||handful:28*|usda_sr_legacy|reference
+vegetable_oil|Vegetable oil (canola/sunflower)|oil;cooking oil;vegetable oil;canola oil;sunflower oil;tel|oils-fats|as_sold|as_sold|884|0|0|100|0|0|7.4|0|0.92|tbsp:13.6*;tsp:4.5|usda_sr_legacy|reference
+olive_oil|Olive oil|olive oil;zaitoon ka tel|oils-fats|as_sold|as_sold|884|0|0|100|0|0|13.8|2|0.91|tbsp:13.5*;tsp:4.5|usda_sr_legacy|reference
+mustard_oil|Mustard oil|sarson ka tel;mustard oil|oils-fats|as_sold|as_sold|884|0|0|100|0|0|11.6|0|0.92|tbsp:13.6*;tsp:4.5|usda_sr_legacy|reference
+coconut_oil|Coconut oil|nariyal tel;coconut oil|oils-fats|as_sold|as_sold|892|0|0|99.1|0|0|82.5|0|0.92|tbsp:13.6*|usda_sr_legacy|reference
+banaspati|Vegetable ghee (banaspati)|banaspati;banaspati ghee;dalda;vanaspati|oils-fats|as_sold|as_sold|884|0|0|100|0|0|25|0||tbsp:12.8*;tsp:4.3|usda_sr_legacy|reference
+margarine|Margarine|margarine|oils-fats|as_sold|as_sold|717|0.2|0.7|80.7|0|0|15|650||tbsp:14.2*|usda_sr_legacy|reference
+mayonnaise|Mayonnaise|mayo;mayonnaise|condiments|as_sold|as_sold|680|1.0|0.6|74.9|0|0.6|11.7|635||tbsp:14*|usda_sr_legacy|reference
+salt|Salt, table|namak;salt|condiments|as_sold|as_sold|0|0|0|0|0|0|0|38758||tsp:6*;pinch:0.4|usda_sr_legacy|reference
+sugar_white|Sugar, white|cheeni;chini;sugar|condiments|as_sold|as_sold|387|0|100|0|0|99.8|0|1||tsp:4.2*;tbsp:12.5;cube:4|usda_sr_legacy|reference
+jaggery|Jaggery (gur)|gur;jaggery;shakkar|condiments|as_sold|as_sold|383|0.4|98|0.1|0|85|0|30||piece:10*;tbsp:15|usda_sr_legacy|reference
+honey|Honey|shahad;shehad;honey|condiments|as_sold|as_sold|304|0.3|82.4|0|0.2|82.1|0|4|1.42|tbsp:21*;tsp:7|usda_sr_legacy|reference
+ketchup|Tomato ketchup|ketchup;tomato sauce;catsup|condiments|as_sold|as_sold|101|1.0|25.8|0.1|0.3|22.8|0|907||tbsp:17*|usda_sr_legacy|reference
+soy_sauce|Soy sauce|soy sauce;soya sauce|condiments|as_sold|as_sold|53|8.1|4.9|0.6|0.8|0.4|0.1|5493|1.15|tbsp:16*|usda_sr_legacy|reference
+chili_powder|Red chili powder|lal mirch;red chilli powder;chili powder|condiments|dried|as_sold|282|13.5|49.7|14.3|34.8|7.2|2.5|1640||tsp:2.7*|usda_sr_legacy|reference
+turmeric|Turmeric, ground|haldi;turmeric|condiments|dried|as_sold|312|9.7|67.1|3.3|22.7|3.2|1.8|27||tsp:3*|usda_sr_legacy|reference
+cumin_seeds|Cumin seeds|zeera;jeera;cumin|condiments|dried|as_sold|375|17.8|44.2|22.3|10.5|2.3|1.5|168||tsp:2.1*|usda_sr_legacy|reference
+black_pepper|Black pepper, ground|kali mirch;black pepper|condiments|dried|as_sold|251|10.4|64|3.3|25.3|0.6|1.4|20||tsp:2.3*|usda_sr_legacy|reference
+imli_chutney|Imli chutney (sweet tamarind)|imli chutney;tamarind chutney;saunth|condiments|prepared|prepared|221|0.8|55|0.2|2|45||||tbsp:20*|nutriloop_recipe_calc|estimate
+achar_mixed|Achar, mixed pickle in oil|achar;pickle;mixed pickle|condiments|prepared|as_sold|176|1.5|8|16|3|2||2000||tbsp:15*|label_typical|estimate
+chicken_karahi|Chicken karahi|karahi;chicken karahi;kadai chicken;kadhai chicken|south-asian-dishes|prepared|prepared|176|15|3.5|11.5|0.8|1.5||||bowl:200*;plate:300|nutriloop_recipe_calc|estimate
+chicken_curry|Chicken curry (salan)|chicken salan;murgh salan;chicken curry;shorba chicken|south-asian-dishes|prepared|prepared|143|13|4|8.5|0.8|1.5||||bowl:200*|nutriloop_recipe_calc|estimate
+chicken_tikka|Chicken tikka (boti)|chicken tikka;tikka boti;tikka|south-asian-dishes|grilled|prepared|150|23|2.5|5.2|0.3|0.8||||piece:30*;skewer:150|nutriloop_recipe_calc|estimate
+tandoori_chicken|Tandoori chicken|tandoori chicken;chicken tandoori;tikka leg piece|south-asian-dishes|grilled|prepared|165|23|2|7.2|0.3|0.8||||leg quarter:150*|nutriloop_recipe_calc|estimate
+seekh_kabab|Seekh kabab|seekh kebab;seekh kabab;kabab;kebab|south-asian-dishes|grilled|prepared|230|17|4|16|0.5|0.8||||piece:45*|nutriloop_recipe_calc|estimate
+chapli_kabab|Chapli kabab|chapli kebab;chapli kabab;chappal kabab|south-asian-dishes|fried|prepared|290|16|8|21.5|1.2|1.0||||piece:100*|nutriloop_recipe_calc|estimate
+shami_kabab|Shami kabab|shami kebab;shami kabab|south-asian-dishes|fried|prepared|220|12.5|12|13.5|2.5|0.8||||piece:50*|nutriloop_recipe_calc|estimate
+nihari|Nihari (beef)|nihari;nahari|south-asian-dishes|prepared|prepared|160|13|4|10.5|0.5|0.8||||bowl:250*|nutriloop_recipe_calc|estimate
+chicken_korma|Chicken korma|korma;qorma;chicken qorma;chicken korma|south-asian-dishes|prepared|prepared|188|13|5|13|0.8|2.0||||bowl:200*|nutriloop_recipe_calc|estimate
+qeema_beef|Qeema (beef mince curry)|keema;qeema;kheema;mince curry;beef keema|south-asian-dishes|prepared|prepared|199|15|5|13.5|1.2|1.5||||bowl:200*|nutriloop_recipe_calc|estimate
+aloo_qeema|Aloo qeema|aloo keema;aloo qeema;keema aloo|south-asian-dishes|prepared|prepared|168|11|8|10.5|1.5|1.2||||bowl:200*|nutriloop_recipe_calc|estimate
+mutton_curry|Mutton curry (gosht salan)|mutton salan;gosht curry;mutton curry;gosht salan;mutton karahi|south-asian-dishes|prepared|prepared|168|14|3.5|11|0.6|1.2||||bowl:200*|nutriloop_recipe_calc|estimate
+daal_gosht|Daal gosht|daal gosht;dal gosht|south-asian-dishes|prepared|prepared|148|10|9|8|2.5|1.0||||bowl:250*|nutriloop_recipe_calc|estimate
+paya|Paya (trotter curry)|paya;paye;trotters|south-asian-dishes|prepared|prepared|142|11|2|10|0|0.5||||bowl:250*|nutriloop_recipe_calc|estimate
+butter_chicken|Butter chicken|butter chicken;murgh makhani|south-asian-dishes|prepared|prepared|174|12.5|5.5|11.5|0.8|3.0||||bowl:200*|nutriloop_recipe_calc|estimate
+chicken_handi|Chicken handi|handi;chicken handi|south-asian-dishes|prepared|prepared|185|13|4|13|0.5|1.5||||bowl:200*|nutriloop_recipe_calc|estimate
+egg_curry|Egg curry (anda curry)|anda curry;egg curry;anda salan|south-asian-dishes|prepared|prepared|150|8|4|11.5|0.8|1.5||||bowl:200*|nutriloop_recipe_calc|estimate
+fish_curry|Fish curry|fish curry;machli salan;fish salan|south-asian-dishes|prepared|prepared|128|13|3.5|7|0.5|1.0||||bowl:200*|nutriloop_recipe_calc|estimate
+samosa|Samosa, potato (fried)|samosa;aloo samosa;samosay|south-asian-dishes|fried|prepared|296|5.5|33|16.5|3|1.5||||piece:70*|nutriloop_recipe_calc|estimate
+pakora|Pakora, vegetable (fried)|pakora;pakoray;pakoda;bhajia|south-asian-dishes|fried|prepared|275|7|25|17|4|2.0||||piece:20*|nutriloop_recipe_calc|estimate
+dahi_bhalla|Dahi bhalla|dahi bhalla;dahi baray;dahi vada|south-asian-dishes|prepared|prepared|158|5.5|20|6.5|2.5|6.0||||bowl:200*|nutriloop_recipe_calc|estimate
+chana_chaat|Chana chaat|chana chaat;chaat;chickpea chaat|south-asian-dishes|prepared|prepared|135|5.5|21|3.8|5|3.0||||bowl:200*|nutriloop_recipe_calc|estimate
+suji_halwa|Suji halwa (semolina pudding)|halwa;suji ka halwa;sooji halwa|sweets-snacks|prepared|prepared|350|4|47|16.5|1|28||||serving:100*|nutriloop_recipe_calc|estimate
+gajar_halwa|Gajar halwa (carrot pudding)|gajar ka halwa;gajrela;carrot halwa|sweets-snacks|prepared|prepared|228|4.5|30|10.5|2.5|24||||serving:100*|nutriloop_recipe_calc|estimate
+kheer|Kheer (rice pudding)|kheer;rice pudding;firni;phirni|sweets-snacks|prepared|prepared|139|3.6|20|5|0.2|13||||bowl:200*|nutriloop_recipe_calc|estimate
+gulab_jamun|Gulab jamun|gulab jamun;gulab jaman|sweets-snacks|fried|prepared|322|5|50|11.5|0.5|40||||piece:40*|nutriloop_recipe_calc|estimate
+jalebi|Jalebi|jalebi;jalaibi|sweets-snacks|fried|prepared|385|3|62|14|0.5|45||||piece:25*|nutriloop_recipe_calc|estimate
+zarda|Zarda (sweet saffron rice)|zarda;meethe chawal;sweet rice|sweets-snacks|prepared|prepared|232|3|42|6|0.8|20||||plate:200*|nutriloop_recipe_calc|estimate
+kulfi|Kulfi|kulfi;malai kulfi|sweets-snacks|prepared|prepared|230|5.5|24|12.5|0|22||||piece:70*|nutriloop_recipe_calc|estimate
+barfi|Barfi (milk)|barfi;burfi;mithai|sweets-snacks|prepared|prepared|400|9|52|17.5|0.5|45||||piece:30*|nutriloop_recipe_calc|estimate
+besan_ladoo|Besan ladoo|ladoo;laddu;besan ladoo|sweets-snacks|prepared|prepared|468|8.5|55|24.5|3|35||||piece:35*|nutriloop_recipe_calc|estimate
+rasmalai|Rasmalai|rasmalai;ras malai|sweets-snacks|prepared|prepared|230|7|27|10.5|0|24||||piece:70*|nutriloop_recipe_calc|estimate
+chai_doodh_patti|Chai, doodh patti (milk tea with sugar)|chai;doodh patti;milk tea;tea with milk;karak chai|beverages|prepared|prepared|55|1.8|7.5|2|0|7.4|||1.02|cup:200*|nutriloop_recipe_calc|estimate
+chai_no_sugar|Chai with milk (no sugar)|chai without sugar;sugar free chai;fika chai|beverages|prepared|prepared|36|1.8|2.6|2|0|2.6|||1.02|cup:200*|nutriloop_recipe_calc|estimate
+bun_kabab|Bun kabab|bun kebab;bun kabab|international-dishes|fried|prepared|244|10|28|10.5|1.5|4.0||||piece:150*|nutriloop_recipe_calc|estimate
+chicken_shawarma|Chicken shawarma (wrap)|shawarma;shawarma roll;chicken shawarma|international-dishes|prepared|prepared|214|12|22|9|1.5|2.5||||piece:250*|nutriloop_recipe_calc|estimate
+pizza_cheese|Pizza, cheese (regular crust)|pizza;cheese pizza|international-dishes|baked|prepared|266|11.4|33.3|9.7|2.3|3.6|4.5|598||slice:107*|usda_fndds|reference
+pizza_pepperoni|Pizza, pepperoni (regular crust)|pepperoni pizza|international-dishes|baked|prepared|293|12.4|33|12.9|2.3|3.8|5.0|680||slice:111*|usda_fndds|reference
+burger_beef|Beef burger (single patty, fast food)|burger;beef burger;hamburger|international-dishes|prepared|prepared|250|13.5|25|11|1.3|5.0||||piece:120*|usda_fndds|estimate
+chicken_burger_fried|Fried chicken burger|zinger;zinger burger;chicken burger;crispy chicken burger|international-dishes|fried|prepared|245|12|24|11.5|1.3|4.0||||piece:200*|usda_fndds|estimate
+fried_chicken|Fried chicken, breaded (with skin)|broast;fried chicken;crispy chicken;broast chicken|international-dishes|fried|prepared|258|22|9|15|0.4|0.3||||piece:120*|usda_fndds|reference
+chicken_nuggets|Chicken nuggets|nuggets;chicken nuggets|international-dishes|fried|prepared|300|15.3|15.7|19.8|0.9|0.5|3.6|600||piece:16*|usda_fndds|reference
+spaghetti_bolognese|Spaghetti bolognese|bolognese;spaghetti with meat sauce|international-dishes|prepared|prepared|126|6.5|15|4.8|1.5|2.5||||plate:350*|nutriloop_recipe_calc|estimate
+mac_and_cheese|Macaroni and cheese|mac and cheese;mac n cheese|international-dishes|prepared|prepared|160|6.5|19|6.6|0.9|1.8||||cup:200*|usda_fndds|estimate
+chicken_salad_grilled|Grilled chicken salad|chicken salad;grilled chicken salad|international-dishes|prepared|prepared|98|10|4|5|1.5|2.0||||bowl:300*|nutriloop_recipe_calc|estimate
+club_sandwich|Club sandwich|club sandwich|international-dishes|prepared|prepared|236|12|22|11.5|1.5|3.0||||piece:200*|nutriloop_recipe_calc|estimate
+chicken_sandwich_grilled|Grilled chicken sandwich|chicken sandwich;grilled chicken sandwich|international-dishes|prepared|prepared|206|14|24|6.5|2|3.0||||piece:180*|nutriloop_recipe_calc|estimate
+fried_rice_chicken|Chicken fried rice|fried rice;chicken fried rice;egg fried rice|international-dishes|fried|prepared|164|6.5|22|5.8|1|0.8||||plate:300*|nutriloop_recipe_calc|estimate
+chow_mein_chicken|Chicken chow mein|chow mein;chowmein;chicken chowmein|international-dishes|fried|prepared|149|7.5|18|5.5|1.2|1.5||||plate:300*|nutriloop_recipe_calc|estimate
+chicken_corn_soup|Chicken corn soup|chicken corn soup;corn soup;chinese soup|international-dishes|prepared|prepared|57|3|8|1.5|0.5|1.5||||bowl:250*|nutriloop_recipe_calc|estimate
+hummus|Hummus|hummus;houmous|international-dishes|prepared|as_sold|166|7.9|14.3|9.6|6.0|0.3|1.4|380||tbsp:15*|usda_sr_legacy|reference
+falafel|Falafel|falafel|international-dishes|fried|prepared|333|13.3|31.8|17.8|4.9|1.5|2.4|294||piece:17*|usda_sr_legacy|reference
+pancakes|Pancakes, plain|pancake;pancakes|international-dishes|fried|prepared|227|6.4|28.3|9.7|0.9|5.0|2.1|439||piece:75*|usda_sr_legacy|reference
+potato_chips|Potato chips (crisps)|chips;crisps;potato chips|sweets-snacks|fried|as_sold|536|7.0|53|34.6|4.4|0.3|3.1|525||packet:30*|usda_sr_legacy|reference
+nimko|Nimko / namkeen mix|nimko;namkeen;bombay mix;daal moth|sweets-snacks|fried|as_sold|508|13|45|32|6|3||||handful:30*|label_typical|estimate
+biscuits_digestive|Digestive biscuits|digestive;digestive biscuits|sweets-snacks|baked|as_sold|466|7|64|21|3.5|17||||piece:15*|label_typical|estimate
+biscuits_plain|Biscuits, plain sweet (glucose type)|biscuit;biscuits;glucose biscuits;cookies|sweets-snacks|baked|as_sold|450|7|75|14|2|25||||piece:6*|label_typical|estimate
+cake_plain|Cake, plain sponge/pound|cake;pound cake;sponge cake;tea cake|sweets-snacks|baked|as_sold|379|5.5|49|18|0.5|30||||slice:60*|usda_sr_legacy|reference
+chocolate_milk|Milk chocolate|chocolate;milk chocolate;chocolate bar|sweets-snacks|as_sold|as_sold|535|7.7|59.4|29.7|3.4|51.5|18.5|79||bar:45*|usda_sr_legacy|reference
+chocolate_dark|Dark chocolate, 70–85% cocoa|dark chocolate|sweets-snacks|as_sold|as_sold|598|7.8|45.9|42.6|10.9|24|24.5|20||square:10*|usda_sr_legacy|reference
+popcorn_air|Popcorn, air-popped|popcorn|sweets-snacks|as_sold|as_sold|387|12.9|77.8|4.5|14.5|0.9|0.6|8||cup:8*|usda_sr_legacy|reference
+water|Water|water;pani;paani|beverages|as_sold|as_sold|0|0|0|0|0|0|0|0|1.0|glass:250*|usda_sr_legacy|reference
+orange_juice|Orange juice|orange juice;malta juice;juice|beverages|as_sold|as_sold|45|0.7|10.4|0.2|0.2|8.4|0|1|1.04|glass:260*|usda_sr_legacy|reference
+apple_juice|Apple juice|apple juice|beverages|as_sold|as_sold|46|0.1|11.3|0.1|0.2|9.6|0|4|1.04|glass:260*|usda_sr_legacy|reference
+cola|Cola soft drink|cola;coke;pepsi;soft drink;cold drink;soda|beverages|as_sold|as_sold|37|0|9.6|0|0|9.0|0|4|1.04|can:343*;glass:260|usda_sr_legacy|reference
+cola_diet|Diet cola|diet coke;diet pepsi;diet soda;zero cola|beverages|as_sold|as_sold|1|0|0.3|0|0|0|0|4|1.0|can:330*|usda_sr_legacy|reference
+coffee_black|Coffee, black|coffee;black coffee;americano|beverages|as_sold|prepared|1|0.1|0|0|0|0|0|2|1.0|cup:240*|usda_sr_legacy|reference
+tea_black|Tea, black (no milk)|black tea;sulemani chai;plain tea|beverages|as_sold|prepared|1|0|0.3|0|0|0|0|3|1.0|cup:240*|usda_sr_legacy|reference
+green_tea|Green tea / kahwa (no sugar)|green tea;kahwa;qehwa;sabz chai|beverages|as_sold|prepared|1|0|0.2|0|0|0|0|1|1.0|cup:240*|usda_sr_legacy|reference
+coconut_water|Coconut water|coconut water;nariyal pani|beverages|as_sold|as_sold|19|0.7|3.7|0.2|1.1|2.6|0.2|105|1.02|glass:245*|usda_sr_legacy|reference
+sugarcane_juice|Sugarcane juice|ganne ka ras;ganay ka juice;sugarcane juice|beverages|as_sold|as_sold|60|0|15|0|0|14|0||1.05|glass:260*|label_typical|estimate
+mango_shake|Mango milkshake|mango shake;mango milkshake|beverages|prepared|prepared|94|2.5|15.5|2.5|0.5|14.5||||glass:300*|nutriloop_recipe_calc|estimate
+banana_shake|Banana milkshake|banana shake;banana milkshake|beverages|prepared|prepared|89|3|14|2.5|0.8|11||||glass:300*|nutriloop_recipe_calc|estimate
+sharbat|Sharbat (sweetened syrup drink)|sharbat;rooh afza;sherbet|beverages|prepared|prepared|50|0|12.5|0|0|12.5|||1.04|glass:250*|nutriloop_recipe_calc|estimate
+latte|Latte (whole milk)|latte;cafe latte;milk coffee|beverages|prepared|prepared|55|2.9|4.3|2.9|0|4.3|||1.03|cup:240*|usda_fndds|reference
+baked_beans|Baked beans, canned|baked beans|packaged|as_sold|as_sold|94|4.8|20.7|0.4|4.1|8.0|0.1|422||cup:254*|usda_sr_legacy|reference
+chicken_sausage|Chicken sausage|sausage;chicken sausage|packaged|as_sold|as_sold|194|14|3|14|0|1||||piece:40*|label_typical|estimate
+frozen_paratha|Frozen paratha (uncooked, as sold)|frozen paratha;ready paratha|packaged|as_sold|as_sold|298|6|38|14|2|1.5||||piece:80*|label_typical|estimate
+jam|Jam, fruit|jam;jelly;fruit jam|packaged|as_sold|as_sold|278|0.4|68.9|0.1|1.1|48.5|0|32||tbsp:20*|usda_sr_legacy|reference
+hazelnut_spread|Hazelnut cocoa spread|chocolate spread;hazelnut spread|packaged|as_sold|as_sold|539|6.3|57.5|30.9|3.4|56.3|10.6|41||tbsp:19*|label_typical|estimate
+cheese_slice_processed|Processed cheese slice|cheese slice;processed cheese|packaged|as_sold|as_sold|303|18|6|23|0|4||1400||slice:20*|label_typical|estimate
+yogurt_fruit|Fruit yogurt, sweetened|flavoured yogurt;fruit yogurt|packaged|as_sold|as_sold|96|3.5|17|1.5|0|15||||pot:100*|label_typical|estimate
+whey_protein|Whey protein powder|whey;protein powder;protein shake powder|supplements|as_sold|as_sold|398|78|8|6|0|4||||scoop:30*|label_typical|estimate
+protein_bar|Protein bar|protein bar|supplements|as_sold|as_sold|355|30|38|11|8|6||||bar:60*|label_typical|estimate

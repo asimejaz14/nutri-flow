@@ -46,7 +46,7 @@ export default function PlansPage() {
               const avg = kcals.length ? kcals.reduce((a, b) => a + b, 0) / kcals.length : 0;
               return (
                 <motion.li variants={listItem} key={p.id}>
-                  <Link href={`/plans/${p.id}`} className={cn("group card p-6 grid gap-4 md:grid-cols-[minmax(0,1fr)_auto] items-center transition-shadow hover:shadow-[var(--shadow-2)]", p.is_active && "ring-2 ring-accent")}>
+                  <Link href={`/plans/${p.id}`} className={cn("group card lift p-6 grid gap-4 md:grid-cols-[minmax(0,1fr)_auto] items-center", p.is_active && "ring-2 ring-accent")}>
                     <div className="min-w-0">
                       <div className="flex items-center gap-2 flex-wrap">
                         <h2 className="display text-[22px] font-medium tracking-[-0.03em] group-hover:underline underline-offset-4 decoration-line-strong">{p.name}</h2>

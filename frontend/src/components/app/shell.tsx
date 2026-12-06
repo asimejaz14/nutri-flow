@@ -10,6 +10,7 @@ import { cn } from "@/components/ui/cn";
 import { Sheet } from "@/components/ui/sheet";
 import { t } from "@/lib/motion";
 import { LogoMark, Wordmark } from "./logo";
+import { ThemeToggle } from "./theme-toggle";
 import { useQuickLog } from "./quick-log-context";
 
 const NAV = [
@@ -47,9 +48,18 @@ export function AppShell({ children, name }: { children: React.ReactNode; name?:
       }
     };
     const s = () => setScrolled(window.scrollY > 8);
+    // Pointer-following light on .lift cards (one delegated listener; CSS does the drawing).
+    const light = (e: PointerEvent) => {
+      const el = (e.target as Element | null)?.closest?.<HTMLElement>(".lift");
+      if (!el) return;
+      const r = el.getBoundingClientRect();
+      el.style.setProperty("--mx", `${e.clientX - r.left}px`);
+      el.style.setProperty("--my", `${e.clientY - r.top}px`);
+    };
+    window.addEventListener("pointermove", light, { passive: true });
     window.addEventListener("keydown", k);
     window.addEventListener("scroll", s, { passive: true });
-    return () => { window.removeEventListener("keydown", k); window.removeEventListener("scroll", s); };
+    return () => { window.removeEventListener("keydown", k); window.removeEventListener("scroll", s); window.removeEventListener("pointermove", light); };
   }, [ql]);
 
   return (
@@ -80,15 +90,20 @@ export function AppShell({ children, name }: { children: React.ReactNode; name?:
 
           <div className="ml-auto lg:ml-0 flex items-center gap-2">
             <button onClick={() => ql.open({ mode: "search" })}
-              className="pressable hidden md:flex items-center gap-2.5 h-10 pl-3.5 pr-2 rounded-full bg-surface shadow-[var(--shadow-1)] ring-1 ring-line text-[13px] text-ink-3 hover:text-ink-2 w-[220px] xl:w-[260px]">
+              className="pressable hidden xl:flex items-center gap-2.5 h-10 pl-3.5 pr-2 rounded-full bg-surface shadow-[var(--shadow-1)] ring-1 ring-line text-[13px] text-ink-3 hover:text-ink-2 w-[240px]">
               <MagnifyingGlass size={16} weight="bold" />
               Search foods…
               <kbd className="ml-auto num text-[10.5px] font-bold px-1.5 h-6 grid place-items-center rounded-full bg-surface-2 text-ink-3">/</kbd>
+            </button>
+            <button onClick={() => ql.open({ mode: "search" })} aria-label="Search foods" title="Search foods ( / )"
+              className="pressable hidden md:grid xl:hidden size-10 place-items-center rounded-full bg-surface text-ink-2 shadow-[var(--shadow-1)] ring-1 ring-line hover:text-ink hover:ring-line-strong">
+              <MagnifyingGlass size={17} weight="bold" />
             </button>
             <button onClick={() => ql.open({ mode: "search" })} aria-label="Log food"
               className="pressable size-10 rounded-full bg-accent text-accent-ink grid place-items-center shadow-[var(--shadow-1),var(--highlight)] hover:bg-accent-strong">
               <Plus size={18} weight="bold" />
             </button>
+            <ThemeToggle />
             <Link href="/settings" aria-label="Settings" className={cn("pressable size-10 rounded-full grid place-items-center text-[13px] font-bold display tracking-normal ring-2 transition-colors",
               isActive("/settings") ? "bg-ink text-on-ink ring-accent" : "bg-surface text-ink ring-transparent shadow-[var(--shadow-1)] hover:ring-line-strong")}>
               {initials(name)}

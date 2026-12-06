@@ -153,7 +153,7 @@ function QuickActions({ onLog, onDescribe, onWeight }: { onLog: () => void; onDe
     <div className="grid grid-cols-3 lg:grid-cols-1 xl:grid-cols-3 gap-2.5">
       {items.map((i) => (
         <button key={i.label} onClick={i.onClick}
-          className={`pressable group text-left rounded-[var(--radius-lg)] p-4 flex flex-col gap-5 ${i.primary ? "bg-ink text-on-ink shadow-[var(--shadow-2)]" : "bg-surface shadow-[var(--shadow-1)] hover:bg-surface-2"}`}>
+          className={`pressable lift group text-left rounded-[var(--radius-lg)] p-4 flex flex-col gap-5 ${i.primary ? "bg-ink text-on-ink shadow-[var(--shadow-2)]" : "bg-surface shadow-[var(--shadow-1)] hover:bg-surface-2"}`}>
           <span className={`size-9 rounded-full grid place-items-center transition-transform duration-200 group-hover:scale-110 ${i.primary ? "bg-accent text-accent-ink" : "bg-surface-2"}`}>
             <i.icon size={17} weight="bold" />
           </span>

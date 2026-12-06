@@ -32,7 +32,7 @@ export function SuggestionsPanel({ date, hasUpcoming }: { date: string; hasUpcom
           {calm ? <ShieldCheck size={13} weight="fill" /> : <Sparkle size={13} weight="fill" />} Adaptive
         </span>
         {!calm && (
-          <button aria-label="Dismiss for today" onClick={() => setDismissed(key)} className="pressable size-7 grid place-items-center rounded-full text-on-ink/50 hover:text-on-ink hover:bg-on-ink/10">
+          <button aria-label="Dismiss for today" onClick={() => setDismissed(key)} className="pressable close-x size-7 grid place-items-center rounded-full text-on-ink/50 hover:text-on-ink hover:bg-on-ink/10">
             <X size={14} weight="bold" />
           </button>
         )}

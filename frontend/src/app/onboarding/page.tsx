@@ -111,7 +111,7 @@ export default function Onboarding() {
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
                     {(Object.keys(GOAL_LABEL) as (keyof typeof GOAL_LABEL)[]).map((g) => (
                       <button key={g} onClick={() => setP({ ...p, goal: g })}
-                        className={cn("pressable card p-5 text-left transition-shadow", p.goal === g ? "ring-2 ring-ink bg-accent-soft" : "hover:shadow-[var(--shadow-2)]")}>
+                        className={cn("pressable card lift p-5 text-left", p.goal === g && "ring-2 ring-ink bg-accent-soft")}>
                         <div className="text-[15px] font-medium">{GOAL_LABEL[g]}</div>
                         <div className="text-[12px] text-ink-3 mt-1">{g === "fat_loss" ? "≈20% below maintenance" : g === "muscle_gain" ? "≈10% above maintenance" : "Eat at maintenance"}</div>
                       </button>

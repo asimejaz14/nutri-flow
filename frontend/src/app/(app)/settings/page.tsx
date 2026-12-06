@@ -1,13 +1,14 @@
 "use client";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { DownloadSimple, Moon, Plus, SignOut, Sun, Trash, UploadSimple, Monitor, PencilSimple, Check } from "@phosphor-icons/react";
-import { motion } from "motion/react";
+import { motion, useReducedMotion } from "motion/react";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { toast } from "sonner";
 import { Page, PageHeader } from "@/components/app/shell";
 import { HouseholdEditor } from "@/components/app/household-editor";
 import { ACCENTS, applyTheme } from "@/components/app/theme";
+import { switchTheme } from "@/components/app/theme-toggle";
 import { draftFrom, draftJson, draftValid, TargetsRow, type TargetDraft } from "@/components/app/targets-editor";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/components/ui/cn";
@@ -280,11 +281,13 @@ function CategoriesSection() {
 function AppearanceSection() {
   const profile = useProfile();
   const save = useSaveProfile();
-  const [prefs, setPrefs] = useState<ThemePrefs>(profile.data?.theme_prefs ?? {});
+  const qc = useQueryClient();
+  const reduce = useReducedMotion();
+  const prefs: ThemePrefs = profile.data?.theme_prefs ?? {};
   const update = (p: ThemePrefs) => {
     const next = { ...prefs, ...p };
-    setPrefs(next);
-    applyTheme(next);
+    qc.setQueryData<Profile>(qk.profile, (x) => (x ? { ...x, theme_prefs: next } : x));
+    if (p.mode) switchTheme(next, reduce); else applyTheme(next);
     save.mutate({ theme_prefs: next });
   };
   return (

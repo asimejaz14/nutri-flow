@@ -37,7 +37,7 @@ export function PortionRow({ line, onChange, onRemove }: { line: CartLine; onCha
       </div>
       <div className="flex items-start gap-2">
         <span className="num text-[15px] text-ink pt-0.5">{line.nutrients ? kcal(line.nutrients.kcal) : "—"}<span className="text-[11px] text-ink-3 ml-0.5">kcal</span></span>
-        <button aria-label={`Remove ${line.name}`} onClick={onRemove} className="pressable size-7 -mt-0.5 grid place-items-center rounded-full text-ink-3 hover:text-ink hover:bg-surface-2">
+        <button aria-label={`Remove ${line.name}`} onClick={onRemove} className="pressable close-x size-7 -mt-0.5 grid place-items-center rounded-full text-ink-3 hover:text-ink hover:bg-surface-2">
           <X size={13} weight="bold" />
         </button>
       </div>

@@ -57,7 +57,7 @@ function Tile({ href, kind, title, n, unit, meta }: { href: string; kind: "recip
   const tot = n.protein_g * 4 + n.carbs_g * 4 + n.fat_g * 9 || 1;
   return (
     <motion.li variants={listItem}>
-      <Link href={href} className="group card p-5 flex flex-col gap-5 h-full transition-shadow duration-200 hover:shadow-[var(--shadow-2)]">
+      <Link href={href} className="group card lift p-5 flex flex-col gap-5 h-full">
         <div className="flex items-start justify-between">
           <FoodIcon kind={kind} size={48} />
           <span className="size-9 rounded-full bg-surface-2 grid place-items-center text-ink-3 transition-all duration-200 group-hover:bg-ink group-hover:text-on-ink group-hover:rotate-45">

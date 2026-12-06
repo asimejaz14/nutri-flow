@@ -88,12 +88,17 @@ export function Sheet({
                   {title && <h2 className="display text-[22px] font-medium tracking-[-0.03em] text-ink">{title}</h2>}
                   {description && <p className="text-[13px] text-ink-3 mt-0.5">{description}</p>}
                 </div>
-                <button aria-label="Close" onClick={onClose} className="pressable -mr-1.5 -mt-0.5 size-8 grid place-items-center rounded-full text-ink-3 hover:text-ink hover:bg-surface-2">
+                <button aria-label="Close" onClick={onClose} className="pressable close-x -mr-1.5 -mt-0.5 size-8 grid place-items-center rounded-full text-ink-3 hover:text-ink hover:bg-surface-2">
                   <X size={16} weight="bold" />
                 </button>
               </div>
             )}
-            <div className="flex-1 overflow-y-auto overscroll-contain px-6 pb-6">{children}</div>
+            <div className="flex-1 overflow-y-auto overscroll-contain px-6 pb-6">
+              {/* content settles in just behind the panel's slide */}
+              <motion.div initial={reduce ? false : { opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.32, delay: 0.1, ease: EASE_OUT }}>
+                {children}
+              </motion.div>
+            </div>
             {footer && <div className="border-t border-line px-6 py-3.5 pb-[max(0.875rem,env(safe-area-inset-bottom))] flex gap-2 justify-end bg-surface rounded-b-[var(--radius-xl)]">{footer}</div>}
           </motion.div>
         </div>

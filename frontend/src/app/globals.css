@@ -204,8 +204,22 @@ body {
   border-radius: 8px;
 }
 
-button, [role="button"], a, label[for], select, summary { cursor: pointer; }
-button:disabled { cursor: not-allowed; }
+button, [role="button"], a, label[for], select, summary, [role="option"], [role="radio"], [role="tab"], [role="menuitem"],
+input[type="checkbox"], input[type="radio"], input[type="range"], label:has(> input[type="checkbox"]) { cursor: pointer; }
+button:disabled, [aria-disabled="true"] { cursor: not-allowed; }
+::selection { background: color-mix(in oklch, var(--accent) 40%, transparent); }
+input, textarea { caret-color: var(--accent-strong, var(--accent)); }
+
+/* Theme switch: the whole page cross-fades (View Transitions API). */
+::view-transition-old(root), ::view-transition-new(root) {
+  animation-duration: 420ms;
+  animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  mix-blend-mode: normal;
+}
+::view-transition-old(root) { animation-name: theme-fade-out; }
+::view-transition-new(root) { animation-name: theme-fade-in; }
+@keyframes theme-fade-out { to { opacity: 0; filter: blur(2px); } }
+@keyframes theme-fade-in { from { opacity: 0; filter: blur(2px); } }
 
 input[type="number"]::-webkit-inner-spin-button,
 input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
@@ -235,7 +249,7 @@ input[type="number"] { -moz-appearance: textfield; }
 }
 
 @utility pressable {
-  transition: transform var(--dur-press) var(--ease-out), background-color var(--dur-fast) ease,
+  transition: transform var(--dur-press) var(--ease-out), translate 200ms var(--ease-out), background-color var(--dur-fast) ease,
     color var(--dur-fast) ease, border-color var(--dur-fast) ease, box-shadow var(--dur-fast) ease, opacity var(--dur-fast) ease;
   &:active:not(:disabled) { transform: scale(0.97); }
 }
@@ -246,6 +260,27 @@ input[type="number"] { -moz-appearance: textfield; }
     color-mix(in oklch, currentColor 42%, transparent) 0 2px,
     transparent 2px 5px
   );
+}
+
+/* Interactive cards: lift, deepen the shadow and catch a soft light that follows the pointer. */
+@utility lift {
+  position: relative;
+  transition: translate 260ms var(--ease-out), box-shadow 260ms var(--ease-out), background-color var(--dur-fast) ease;
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      translate: 0 -3px;
+      box-shadow: var(--shadow-2), 0 0 0 1px var(--line-strong);
+      background-image: radial-gradient(320px circle at var(--mx, 50%) var(--my, 0%), color-mix(in oklch, var(--accent) 9%, transparent), transparent 70%);
+    }
+  }
+  &:active { translate: 0 -1px; }
+}
+
+/* Close (×) buttons: the icon turns a quarter on hover. */
+@utility close-x {
+  & svg { transition: rotate 260ms var(--ease-out), scale 160ms var(--ease-out); }
+  @media (hover: hover) { &:hover svg { rotate: 90deg; } }
+  &:active svg { scale: 0.85; }
 }
 
 @utility scrollbar-none {
@@ -314,4 +349,6 @@ input[type="number"] { -moz-appearance: textfield; }
     scroll-behavior: auto !important;
   }
   .pressable:active:not(:disabled) { transform: none; }
+  .lift:hover { translate: none !important; }
+  ::view-transition-old(root), ::view-transition-new(root) { animation: none !important; }
 }

@@ -1,5 +1,6 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { createContext, useContext, useEffect, useMemo, useState } from "react";
 import { useMe } from "@/lib/queries";
 import type { Preferences } from "@/lib/types";
@@ -34,7 +35,9 @@ function inkOn(hex: string): string {
 }
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
-  const { data: me } = useMe();
+  const pathname = usePathname();
+  // Signed-out pages have no session to read; skip the request there.
+  const { data: me } = useMe(!/^\/(login|register)/.test(pathname));
   const [draft, setDraft] = useState<Partial<Preferences> | null>(null);
   const prefs = useMemo<Resolved>(() => ({ ...DEFAULTS, ...(me?.preferences ?? {}), ...(draft ?? {}) }) as Resolved, [me, draft]);
 

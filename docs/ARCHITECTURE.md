@@ -201,3 +201,19 @@ rolled-back transaction. Coverage: calculations, unit conversion, recipe yield
 maths, swap/replace, planned vs consumed, history snapshots after food edits,
 budget recalculation, adaptive engine edge cases, NL parser, idempotent
 seeding, and seed validation.
+
+## 9. Frontend (`frontend/src`)
+
+| Path | Role |
+|---|---|
+| `app/(auth)` | Sign in / register (the browser time zone is sent at registration) |
+| `app/onboarding` | Profile → estimated targets → training days → start choice |
+| `app/(app)` | Authenticated shell: Today (`/`, `/day/[date]`), journal, plans, foods, recipes & saved meals, progress, settings |
+| `components/day` | Day timeline, budget panel, item sheet (amount / similar foods / search), suggestions sheet |
+| `components/log` | Global log sheet (`L` shortcut): search, describe (NLP), saved, estimate, multi-item list |
+| `components/budget` | The three-state budget bar (eaten / planned / headroom) |
+| `components/ui` | Design-system primitives: button, fields, responsive sheet (drawer on phones, dialog on desktop), segmented control, menu, confirm |
+| `lib/portion.ts` | Client mirror of the unit maths for instant previews; the API stays authoritative |
+| `lib/queries.ts` | TanStack Query hooks. Day-plan mutations return the full overview, which replaces the cache directly |
+
+Theming: `ThemeProvider` applies the user's preferences (theme, accent, font, density) as CSS variables on `<html>`. An inline script applies the stored theme before first paint to avoid a flash. `cn()` uses tailwind-merge so call-site classes override component defaults.

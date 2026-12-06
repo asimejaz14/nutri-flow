@@ -14,7 +14,7 @@ import { Segmented } from "@/components/ui/tabs";
 import { api } from "@/lib/api";
 import { cn } from "@/lib/cn";
 import { fmt, portionText } from "@/lib/format";
-import type { DayMeal, Food, Nutrients, PlanItem } from "@/lib/types";
+import type { Food, Nutrients, PlanItem } from "@/lib/types";
 
 export interface Alternative {
   food: Food;
@@ -37,15 +37,17 @@ export function ItemSheet({
   onRemove,
   onRestore,
   busy,
+  scopeNote = "changes apply to this day only",
 }: {
   item: PlanItem | null;
-  meal: DayMeal | null;
+  meal: { name: string } | null;
   onClose: () => void;
   onAdjust: (p: Portion) => void;
   onReplace: (food: Food, p: Portion) => void;
   onRemove: () => void;
   onRestore: () => void;
   busy: boolean;
+  scopeNote?: string;
 }) {
   const [tab, setTab] = useState<Tab>("amount");
   const [mode, setMode] = useState<"energy" | "protein">("energy");
@@ -55,7 +57,7 @@ export function ItemSheet({
 
   useEffect(() => {
     if (item) {
-      setTab(item.deleted ? "amount" : "amount");
+      setTab("amount");
       setPortion({ quantity: Number(item.quantity), unit: item.unit, serving_unit_id: item.serving_unit_id });
     }
   }, [item]);
@@ -88,7 +90,7 @@ export function ItemSheet({
       open={open}
       onOpenChange={(o) => !o && onClose()}
       title={item?.name ?? ""}
-      description={meal ? `${meal.name} · ${item ? portionText(Number(item.quantity), item.unit) : ""} · changes apply to this day only` : undefined}
+      description={meal ? `${meal.name} · ${item ? portionText(Number(item.quantity), item.unit) : ""} · ${scopeNote}` : undefined}
       size="md"
     >
       {item ? (

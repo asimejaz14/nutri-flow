@@ -40,9 +40,15 @@ const confidenceCopy: Record<string, { label: string; tip: string }> = {
 };
 
 /** Only estimates get a visible marker; reference data is the quiet default. */
-export function ConfidenceMark({ confidence, always }: { confidence: Confidence; always?: boolean }) {
+export function ConfidenceMark({ confidence, always, compact }: { confidence: Confidence; always?: boolean; compact?: boolean }) {
   if (confidence !== "estimate" && !always) return null;
   const c = confidenceCopy[confidence] ?? confidenceCopy.estimate;
+  if (compact)
+    return (
+      <span title={c.tip} aria-label={c.label} className="text-2xs font-bold text-warn">
+        ≈
+      </span>
+    );
   return (
     <span
       title={c.tip}

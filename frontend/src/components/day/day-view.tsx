@@ -100,7 +100,7 @@ export function DayView({ date }: { date: string }) {
         <section aria-label="Meals and entries" className="min-w-0">
           {hasPlan || day.logs.length ? (
             <motion.ol variants={stagger(0.05)} initial="hidden" animate="show" className="relative">
-              <span aria-hidden className="absolute bottom-6 left-[calc(3.25rem+0.75rem-3px)] top-5 w-px bg-line sm:left-[calc(4rem+0.75rem-3px)]" />
+              <span aria-hidden className="absolute bottom-6 left-[calc(4rem+10px-0.5px)] top-5 w-px bg-line sm:left-[calc(4.5rem+10px-0.5px)]" />
               {timeline.map((e) =>
                 e.kind === "meal" ? (
                   <MealBlock

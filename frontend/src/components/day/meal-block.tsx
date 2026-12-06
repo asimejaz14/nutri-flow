@@ -20,13 +20,13 @@ const changeCopy: Record<string, string> = {
 
 export function TimelineRow({ time, done, muted, children }: { time: string | null; done?: boolean; muted?: boolean; children: React.ReactNode }) {
   return (
-    <motion.li variants={fadeUp} className="relative grid grid-cols-[3.25rem_minmax(0,1fr)] gap-3 sm:grid-cols-[4rem_minmax(0,1fr)]">
+    <motion.li variants={fadeUp} className="relative grid grid-cols-[4rem_minmax(0,1fr)] gap-5 sm:grid-cols-[4.5rem_minmax(0,1fr)]">
       <div className="relative flex flex-col items-end pt-4">
-        <span className={cn("tnum text-2xs font-semibold", muted ? "text-faint" : "text-muted")}>{time ? timeLabel(time) : ""}</span>
+        <span className={cn("tnum whitespace-nowrap text-2xs font-semibold", muted ? "text-faint" : "text-muted")}>{time ? timeLabel(time) : ""}</span>
         <span
           aria-hidden
           className={cn(
-            "absolute -right-[7.5px] top-[19px] size-[9px] rounded-full border-2",
+            "absolute -right-[15px] top-[19px] size-[10px] rounded-full border-2",
             done ? "border-accent bg-accent" : muted ? "border-line-strong bg-paper" : "border-ink/40 bg-paper",
           )}
         />
@@ -156,7 +156,7 @@ export function MealBlock({
                           </span>
                         ) : null}
                         <span className="ml-1.5">
-                          <ConfidenceMark confidence={it.confidence} />
+                          <ConfidenceMark confidence={it.confidence} compact />
                         </span>
                       </span>
                       <span className="tnum shrink-0 text-xs text-muted group-hover:text-ink">{fmt(it.nutrients.energy_kcal)} kcal</span>

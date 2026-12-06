@@ -31,7 +31,7 @@ export const qk = {
   quick: ["foods", "quick"] as const,
 };
 
-export const useMe = () => useQuery({ queryKey: qk.me, queryFn: () => api.get<Me>("/auth/me"), retry: false, staleTime: 60_000 });
+export const useMe = (enabled = true) => useQuery({ queryKey: qk.me, queryFn: () => api.get<Me>("/auth/me"), retry: false, staleTime: 60_000, enabled });
 export const useDay = (date: string) => useQuery({ queryKey: qk.day(date), queryFn: () => api.get<DayOverview>(`/day/${date}`) });
 export const useProfile = () => useQuery({ queryKey: qk.profile, queryFn: () => api.get<Profile>("/profile") });
 export const useTargets = () => useQuery({ queryKey: qk.targets, queryFn: () => api.get<TargetsResponse>("/targets") });

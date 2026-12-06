@@ -58,7 +58,7 @@ export function FoodPicker({
             setQ(e.target.value);
             setOpen(null);
           }}
-          placeholder="Search foods — e.g. roti, daal, chicken karahi"
+          placeholder="Search foods — roti, daal, karahi"
           aria-label="Search foods"
           className="h-11 w-full rounded-ctl border border-line-strong bg-surface pl-9 pr-9 text-sm placeholder:text-faint focus:border-accent focus:outline-none focus:ring-4 focus:ring-accent/15"
         />
@@ -148,7 +148,7 @@ function FoodRow({
           <span className="flex w-full items-center gap-1.5">
             <span className="truncate text-sm font-semibold">{food.name}</span>
             {food.is_favorite ? <Star className="size-3 shrink-0 fill-carbs text-carbs" aria-label="Favourite" /> : null}
-            <ConfidenceMark confidence={food.confidence} />
+            <ConfidenceMark confidence={food.confidence} compact />
           </span>
           <span className="tnum truncate text-xs text-muted">
             {portionText(d.quantity, d.unit)} · {fmt(kcal)} kcal

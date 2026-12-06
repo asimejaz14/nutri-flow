@@ -27,6 +27,8 @@ for r in (auth, profile, categories, foods, recipes, plans, days, logs, progress
     app.include_router(r.router, prefix="/api/v1")
 
 
-@app.get("/api/health")
+# GET and HEAD: uptime monitors (e.g. UptimeRobot) send HEAD by default.
+@app.api_route("/api/health", methods=["GET", "HEAD"], include_in_schema=False)
+@app.api_route("/", methods=["GET", "HEAD"], include_in_schema=False)
 def health():
     return {"status": "ok"}

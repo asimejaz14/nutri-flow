@@ -1,5 +1,7 @@
 // Thin fetch client with JWT access/refresh handling. Backend: FastAPI /api/v1.
-export const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000/api/v1";
+// Accepts the bare host (https://api.example.com) or the full base (…/api/v1).
+const RAW_API_URL = (process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000").replace(/\/+$/, "");
+export const API_URL = RAW_API_URL.endsWith("/api/v1") ? RAW_API_URL : `${RAW_API_URL}/api/v1`;
 
 const ACCESS = "nl.access";
 const REFRESH = "nl.refresh";

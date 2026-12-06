@@ -29,7 +29,7 @@ PROFILE = {
     "sex": "male", "birth_date": "1996-06-15", "height_cm": 178, "current_weight_kg": 72,
     "goal": "maintenance", "activity_level": "moderate", "timezone": "Asia/Karachi", "onboarding_complete": True,
 }
-TARGETS = {"day_type": "default", "kcal": 2650, "protein_g": 150, "carbs_g": 345, "fat_g": 75, "fiber_g": 40, "source": "manual"}
+TARGETS = {"day_type": "default", "kcal": 2600, "protein_g": 150, "carbs_g": 345, "fat_g": 75, "fiber_g": 40, "source": "manual"}
 
 # Meal slots and their default times (existing categories are retimed; missing ones are created)
 SLOTS = [
@@ -154,9 +154,9 @@ def main(email: str) -> None:
              "items": [F("Coffee, black", 1, "cup"), R("Anda bhurji (3 eggs)"), chapati]},
             {"name": "Post-workout", "meal_category_id": cat["post-workout"], "scheduled_time": "13:15", "shared_with": [],
              "items": [F("Whey protein powder (typical)", 1, "scoop"), {"food_id": custom["Creatine monohydrate"], "quantity": 5, "unit": "g"},
-                       F("Banana", 1, "piece"), F("Dates, deglet noor", 20, "g")]},
+                       F("Banana", 1, "piece"), F("Dates, deglet noor", 10, "g")]},
             {"name": "Lunch", "meal_category_id": cat["lunch"], "scheduled_time": "15:00",
-             "items": [R(lunch), F("Rice, white basmati, dry", 65, "g"), R("Kachumber salad (full)"), F("Yogurt (dahi), plain whole milk", 150, "g")]},
+             "items": [R(lunch), F("Rice, white basmati, dry", 45, "g"), R("Kachumber salad (full)"), F("Yogurt (dahi), plain whole milk", 150, "g")]},
             {"name": "Snacks", "meal_category_id": cat["snacks"], "scheduled_time": "18:30", "shared_with": [],
              "items": [{"food_id": custom["Bhuna chana (roasted, with chilka)"], "quantity": 40, "unit": "g"}, F("Guava", 120, "g"), F("Almonds", 10, "piece")]},
             {"name": "Dinner", "meal_category_id": cat["dinner"], "scheduled_time": "21:30",
@@ -170,7 +170,7 @@ def main(email: str) -> None:
             ok(c.delete(f"{API}/plans/{p['id']}"), "remove old plan")
     plan = ok(c.post(f"{API}/plans", json={
         "name": PLAN_NAME, "kind": "weekly",
-        "description": "2,650 kcal recomposition plan, re-timed for waking ~10:45 and training at 12:00. Sunday is the rest day — same food.",
+        "description": "2,600 kcal recomposition plan, re-timed for waking ~10:45 and training at 12:00. Sunday is the rest day — same food.",
         "days": [{"weekday": w, "meals": day_meals(*ROTATION[w])} for w in range(7)],
     }), "plan")
     ok(c.post(f"{API}/plans/{plan['id']}/activate", params={"reset_today": True}), "activate")

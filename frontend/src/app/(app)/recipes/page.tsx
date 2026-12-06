@@ -12,6 +12,7 @@ import { grams, kcal } from "@/lib/format";
 import { listItem, stagger } from "@/lib/motion";
 import { useRecipes, useTemplates } from "@/lib/queries";
 import type { Nutrients } from "@/lib/types";
+import { MacroName } from "@/components/charts/macro-bar";
 
 export default function RecipesPage() {
   const [tab, setTab] = useState<"recipes" | "meals">("recipes");
@@ -73,8 +74,8 @@ function Tile({ href, kind, title, n, unit, meta }: { href: string; kind: "recip
             <span className="text-[11.5px] font-bold text-ink-3 ml-1.5">kcal {unit}</span>
           </div>
           <div className="flex gap-1">
-            {([["P", n.protein_g, "var(--protein-tint)"], ["C", n.carbs_g, "var(--carbs-tint)"], ["F", n.fat_g, "var(--fat-tint)"]] as const).map(([l, v, bg]) => (
-              <span key={l} className="h-7 px-2.5 rounded-full text-[11.5px] font-bold num inline-flex items-center" style={{ background: bg }}>{grams(v, 0)}{l}</span>
+            {([["protein_g", n.protein_g, "var(--protein-tint)"], ["carbs_g", n.carbs_g, "var(--carbs-tint)"], ["fat_g", n.fat_g, "var(--fat-tint)"]] as const).map(([k, v, bg]) => (
+              <span key={k} className="h-7 px-2.5 rounded-full text-[11.5px] font-bold num inline-flex items-center gap-1" style={{ background: bg }}>{grams(v, 0)}g <MacroName k={k} className="font-semibold" /></span>
             ))}
           </div>
         </div>

@@ -7,6 +7,7 @@ import { Skeleton } from "@/components/ui/misc";
 import { api } from "@/lib/api";
 import { grams, kcal, portion, signed } from "@/lib/format";
 import { useDayMutation, useSuggestions } from "@/lib/queries";
+import { MacroName } from "@/components/charts/macro-bar";
 
 /** Dark insight card: optional adjustments to the remaining planned meals. Nothing changes until accepted. */
 export function SuggestionsPanel({ date, hasUpcoming }: { date: string; hasUpcoming: boolean }) {
@@ -63,7 +64,7 @@ export function SuggestionsPanel({ date, hasUpcoming }: { date: string; hasUpcom
               <div className="text-[12px] text-on-ink/55 num">
                 <span className="line-through decoration-on-ink/30">{kcal(data.projected_before.kcal)}</span>{" → "}
                 <span className="text-on-ink font-bold">{kcal(data.projected_after.kcal)}</span>{data.target ? ` / ${kcal(data.target.kcal)} kcal` : " kcal"}
-                {" · "}P {grams(data.projected_after.protein_g, 0)} g
+                {" · "}<MacroName k="protein_g" /> {grams(data.projected_after.protein_g, 0)} g
               </div>
               <Button size="sm" variant="accent" loading={accept.isPending && (accept.variables?.length ?? 0) > 1}
                 onClick={() => accept.mutate(data.adjustments.map((a) => ({ item_id: a.item_id, to_quantity: a.to_quantity })))}>

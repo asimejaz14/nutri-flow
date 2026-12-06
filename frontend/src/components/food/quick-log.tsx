@@ -20,6 +20,7 @@ import type { Food, MealCategory, ParsedItem, Recipe } from "@/lib/types";
 import { defaultPortion, nutrientsFor } from "@/lib/units";
 import { FoodPicker, type Pick } from "./food-picker";
 import { PortionRow, type CartLine } from "./portion-row";
+import { MacroName } from "@/components/charts/macro-bar";
 
 function guessCategory(cats: MealCategory[] | undefined): number | null {
   if (!cats?.length) return null;
@@ -152,7 +153,7 @@ export function QuickLogSheet() {
         <div className="flex items-center gap-3 w-full">
           <div className="flex-1 min-w-0">
             <div className="num text-[15px] text-ink">{kcal(totals.kcal)} <span className="text-[12px] text-ink-3">kcal</span></div>
-            <div className="num text-[11px] text-ink-3">P {grams(totals.protein_g)} · C {grams(totals.carbs_g)} · F {grams(totals.fat_g)}</div>
+            <div className="num text-[11px] text-ink-3"><MacroName k="protein_g" /> {grams(totals.protein_g)} · <MacroName k="carbs_g" /> {grams(totals.carbs_g)} · <MacroName k="fat_g" /> {grams(totals.fat_g)}</div>
           </div>
           <Button variant="primary" size="lg" disabled={!count || invalid} loading={submit.isPending} onClick={() => submit.mutate()}>
             {count ? `Log ${count} ${count === 1 ? "item" : "items"}` : "Log"}

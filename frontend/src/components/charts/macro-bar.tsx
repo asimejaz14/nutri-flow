@@ -54,10 +54,24 @@ export function MacroSplit({ protein, carbs, fat, className }: { protein: number
 
 export function MacroInline({ n, className }: { n: { protein_g: number; carbs_g: number; fat_g: number }; className?: string }) {
   return (
-    <span className={cn("num text-[12px] text-ink-3 inline-flex gap-2", className)}>
-      <span><span style={{ color: "var(--protein)" }}>P</span> {grams(n.protein_g)}</span>
-      <span><span style={{ color: "var(--carbs)" }}>C</span> {grams(n.carbs_g)}</span>
-      <span><span style={{ color: "var(--fat)" }}>F</span> {grams(n.fat_g)}</span>
+    <span className={cn("num text-[12px] text-ink-3 inline-flex flex-wrap gap-x-2.5", className)}>
+      <span><MacroName k="protein_g" style={{ color: "var(--protein)" }} /> {grams(n.protein_g)}</span>
+      <span><MacroName k="carbs_g" style={{ color: "var(--carbs)" }} /> {grams(n.carbs_g)}</span>
+      <span><MacroName k="fat_g" style={{ color: "var(--fat)" }} /> {grams(n.fat_g)}</span>
+    </span>
+  );
+}
+
+const MACRO_NAMES = {
+  kcal: ["Calories", "kcal"], protein_g: ["Protein", "P"], carbs_g: ["Carbs", "C"], fat_g: ["Fat", "F"], fiber_g: ["Fibre", "Fb"],
+} as const;
+
+/** Full macro name; collapses to its initial on small screens (< 640px). */
+export function MacroName({ k, className, style }: { k: keyof typeof MACRO_NAMES; className?: string; style?: React.CSSProperties }) {
+  const [full, short] = MACRO_NAMES[k];
+  return (
+    <span className={className} style={style} title={full}>
+      <span className="hidden sm:inline">{full}</span><span className="sm:hidden" aria-hidden>{short}</span><span className="sr-only sm:hidden">{full}</span>
     </span>
   );
 }

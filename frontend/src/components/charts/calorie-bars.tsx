@@ -5,6 +5,7 @@ import { cn } from "@/components/ui/cn";
 import { niceDate, parseISO } from "@/lib/dates";
 import { grams, kcal } from "@/lib/format";
 import type { DaySummary } from "@/lib/types";
+import { MacroName } from "@/components/charts/macro-bar";
 
 /** Daily energy vs target. Bars are actual intake; the tick is that day's target. Click to inspect a day. */
 export function CalorieBars({ days, start, end, onSelect, today }: { days: DaySummary[]; start: string; end: string; onSelect: (d: string) => void; today: string }) {
@@ -47,7 +48,7 @@ export function CalorieBars({ days, start, end, onSelect, today }: { days: DaySu
       {h && (
         <div className="pointer-events-none absolute -top-2 right-0 rounded-[8px] bg-ink text-on-ink px-3 py-2 text-[12px] shadow-[var(--shadow-2)]">
           <div className="font-medium">{niceDate(h.date, today)} · {h.day_type === "gym" ? "gym" : "rest"}</div>
-          <div className="num opacity-80">{kcal(h.consumed.kcal)}{h.target ? ` / ${kcal(h.target.kcal)}` : ""} kcal · P {grams(h.consumed.protein_g, 0)} g</div>
+          <div className="num opacity-80">{kcal(h.consumed.kcal)}{h.target ? ` / ${kcal(h.target.kcal)}` : ""} kcal · <MacroName k="protein_g" /> {grams(h.consumed.protein_g, 0)} g</div>
         </div>
       )}
     </div>

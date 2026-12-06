@@ -20,6 +20,7 @@ import { shortDate, WEEKDAYS } from "@/lib/dates";
 import { ACTIVITY_LABEL, GOAL_LABEL, kcal } from "@/lib/format";
 import { errorText, qk, useFoodCategories, useMealCategories, useProfile, useSchedule, useTargets } from "@/lib/queries";
 import type { Profile, ThemePrefs } from "@/lib/types";
+import { MacroName } from "@/components/charts/macro-bar";
 
 const SECTIONS = [
   ["profile", "Profile"], ["targets", "Targets"], ["household", "Household"], ["schedule", "Training schedule"], ["categories", "Categories"], ["appearance", "Appearance"], ["data", "Data & account"],
@@ -176,7 +177,7 @@ function TargetsSection() {
               <li key={t.id} className="px-4 py-2.5 flex items-center gap-3 flex-wrap">
                 <span className="w-24 text-ink-2">From {shortDate(t.effective_from)}</span>
                 <Mark>{t.day_type}</Mark>
-                <span className="num text-ink-2">{kcal(t.kcal)} kcal · P {Math.round(t.protein_g)} · C {Math.round(t.carbs_g)} · F {Math.round(t.fat_g)} · Fb {Math.round(t.fiber_g)}</span>
+                <span className="num text-ink-2">{kcal(t.kcal)} kcal · <MacroName k="protein_g" /> {Math.round(t.protein_g)} g · <MacroName k="carbs_g" /> {Math.round(t.carbs_g)} g · <MacroName k="fat_g" /> {Math.round(t.fat_g)} g · <MacroName k="fiber_g" /> {Math.round(t.fiber_g)} g</span>
               </li>
             ))}
           </ul>

@@ -13,6 +13,7 @@ import { api } from "@/lib/api";
 import { grams, kcal, portion, scaleN, signed, unitLabel } from "@/lib/format";
 import type { Alternative, DayItem, DayMeal, Food, Nutrients } from "@/lib/types";
 import { nutrientsFor, stepFor } from "@/lib/units";
+import { MacroName } from "@/components/charts/macro-bar";
 
 export function DeltaRow({ before, after }: { before: Nutrients; after: Nutrients }) {
   const cells = [
@@ -99,7 +100,7 @@ export function ReplaceSheet({ date, item, onClose, onConfirm, pending }: {
                         <Similarity score={a.score} />
                         <div className="flex-1 min-w-0">
                           <div className="text-[14px] text-ink truncate">{a.food.name}</div>
-                          <div className="num text-[12px] text-ink-3">{Math.round(a.suggested_quantity)} g · P {signed(a.delta.protein_g)} · C {signed(a.delta.carbs_g)} · F {signed(a.delta.fat_g)}</div>
+                          <div className="num text-[12px] text-ink-3">{Math.round(a.suggested_quantity)} g · <MacroName k="protein_g" /> {signed(a.delta.protein_g)} · <MacroName k="carbs_g" /> {signed(a.delta.carbs_g)} · <MacroName k="fat_g" /> {signed(a.delta.fat_g)}</div>
                         </div>
                         <span className="num text-[14px]">{kcal(a.nutrients.kcal)}</span>
                       </button>

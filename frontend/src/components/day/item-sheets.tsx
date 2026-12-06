@@ -14,6 +14,7 @@ import { grams, kcal, portion, scaleN, signed, unitLabel } from "@/lib/format";
 import type { Alternative, DayItem, DayMeal, Food, Nutrients } from "@/lib/types";
 import { nutrientsFor, stepFor } from "@/lib/units";
 import { MacroName } from "@/components/charts/macro-bar";
+import { Select } from "@/components/ui/select";
 
 export function DeltaRow({ before, after }: { before: Nutrients; after: Nutrients }) {
   const cells = [
@@ -75,9 +76,9 @@ export function ReplaceSheet({ date, item, onClose, onConfirm, pending }: {
               </div>
               <div className="flex gap-2">
                 <NumberStepper className="w-40" value={chosen.quantity} step={stepFor(chosen.unit)} onChange={(v) => setChosen({ ...chosen, quantity: v })} ariaLabel="Quantity" />
-                <select aria-label="Unit" value={chosen.unit} onChange={(e) => setChosen({ ...chosen, unit: e.target.value })} className="field-input !w-auto">
+                <Select aria-label="Unit" value={chosen.unit} onChange={(e) => setChosen({ ...chosen, unit: e.target.value })} className="field-input !w-auto">
                   {chosen.food.units.map((u) => <option key={u} value={u}>{unitLabel(u, 2)}</option>)}
-                </select>
+                </Select>
               </div>
               {preview && <DeltaRow before={item.nutrients} after={preview} />}
               <Button variant="ghost" size="sm" className="self-start" onClick={() => setChosen(null)}>Choose a different food</Button>

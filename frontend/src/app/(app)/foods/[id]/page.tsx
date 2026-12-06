@@ -17,6 +17,7 @@ import { grams, kcal, PREP_LABEL, QUALITY_LABEL, unitLabel } from "@/lib/format"
 import { errorText, qk, useFood } from "@/lib/queries";
 import type { FoodFull } from "@/lib/types";
 import { nutrientsFor, stepFor } from "@/lib/units";
+import { Select } from "@/components/ui/select";
 
 export default function FoodDetail() {
   const { id } = useParams<{ id: string }>();
@@ -191,9 +192,9 @@ function PortionCalc({ food }: { food: FoodFull }) {
       <h3 className="display text-[19px] font-medium tracking-[-0.025em] mb-4">Portion calculator</h3>
       <div className="flex gap-2 flex-wrap items-center">
         <NumberStepper className="w-40" value={q} step={stepFor(u)} onChange={setQ} ariaLabel="Quantity" />
-        <select aria-label="Unit" className="field-input !w-auto" value={u} onChange={(e) => setU(e.target.value)}>
+        <Select aria-label="Unit" className="field-input !w-auto" value={u} onChange={(e) => setU(e.target.value)}>
           {food.units.map((x) => <option key={x} value={x}>{unitLabel(x, 2)}</option>)}
-        </select>
+        </Select>
         {r.grams != null && u !== "g" && <span className="num text-[13px] text-ink-3">= {grams(r.grams)} g</span>}
       </div>
       {r.n && (

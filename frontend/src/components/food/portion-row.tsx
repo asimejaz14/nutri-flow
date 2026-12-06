@@ -8,6 +8,7 @@ import { listItem } from "@/lib/motion";
 import { stepFor } from "@/lib/units";
 import type { Nutrients } from "@/lib/types";
 import { MacroInline } from "@/components/charts/macro-bar";
+import { Select } from "@/components/ui/select";
 
 export type CartLine = {
   key: string;
@@ -43,9 +44,8 @@ export function PortionRow({ line, onChange, onRemove }: { line: CartLine; onCha
       {line.kind !== "estimate" && (
         <div className="col-span-2 flex gap-2">
           <NumberStepper size="sm" className="w-36" value={line.quantity} step={stepFor(line.unit)} onChange={(v) => onChange({ quantity: v })} ariaLabel={`Quantity of ${line.name}`} />
-          <select aria-label="Unit" value={line.unit} onChange={(e) => onChange({ unit: e.target.value })} className="field-input !h-8 !w-auto text-[13px]">
-            {line.units.map((u) => <option key={u} value={u}>{unitLabel(u, 2)}</option>)}
-          </select>
+          <Select aria-label="Unit" value={line.unit} onValueChange={(unit) => onChange({ unit })} className="!h-8 !w-[116px] !px-3 text-[13px]"
+            options={line.units.map((u) => ({ value: u, label: unitLabel(u, 2) }))} />
           {line.grams != null && line.unit !== "g" && <span className="self-center num text-[12px] text-ink-3">≈ {Math.round(line.grams)} g</span>}
         </div>
       )}

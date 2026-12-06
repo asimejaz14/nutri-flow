@@ -195,7 +195,7 @@ function PlanEditor({ plan }: { plan: Plan }) {
                 const mt = totalOf(m.items);
                 return (
                   <motion.section layout key={m.key} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, scale: 0.98 }} transition={t.base} className="card p-4 md:p-5">
-                    <div className="grid grid-cols-[1fr_auto] sm:grid-cols-[minmax(0,1fr)_160px_120px_auto] gap-2 items-center mb-2">
+                    <div className="grid grid-cols-[1fr_auto] sm:grid-cols-[minmax(0,1fr)_160px_136px_auto] gap-2 items-center mb-2">
                       <Input aria-label="Meal name" value={m.name} onChange={(e) => setMeal(m.key, { name: e.target.value })} className="!h-9 font-medium" />
                       <Select aria-label="Meal category" className="!h-9 hidden sm:block" value={m.meal_category_id ?? ""} onChange={(e) => setMeal(m.key, { meal_category_id: e.target.value ? Number(e.target.value) : null })}>
                         <option value="">No category</option>

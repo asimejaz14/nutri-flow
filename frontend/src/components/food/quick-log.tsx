@@ -13,7 +13,7 @@ import { Mark } from "@/components/ui/misc";
 import { Segmented } from "@/components/ui/segmented";
 import { Sheet } from "@/components/ui/sheet";
 import { api } from "@/lib/api";
-import { addDays, nowHHMM } from "@/lib/dates";
+import { addDays, niceDate, nowHHMM } from "@/lib/dates";
 import { addN, emptyNutrients, grams, kcal, scaleN, unitLabel } from "@/lib/format";
 import { errorText, qk, useInvalidateDay, useMealCategories, useProfile } from "@/lib/queries";
 import type { Food, MealCategory, ParsedItem, Recipe } from "@/lib/types";
@@ -21,6 +21,8 @@ import { defaultPortion, nutrientsFor } from "@/lib/units";
 import { FoodPicker, type Pick } from "./food-picker";
 import { PortionRow, type CartLine } from "./portion-row";
 import { MacroName } from "@/components/charts/macro-bar";
+import { Select } from "@/components/ui/select";
+import { TimeInput } from "@/components/ui/time-picker";
 
 function guessCategory(cats: MealCategory[] | undefined): number | null {
   if (!cats?.length) return null;
@@ -139,14 +141,14 @@ export function QuickLogSheet() {
       title="Log food"
       description={
         <span className="flex items-center gap-2 flex-wrap">
-          <select aria-label="Date" value={date} onChange={(e) => setDate(e.target.value)} className="bg-transparent text-ink-2 hover:text-ink outline-none">
+          <Select variant="ghost" aria-label="Date" value={date} onChange={(e) => setDate(e.target.value)} className="font-semibold">
             {[0, -1, -2, -3, -4, -5, -6].map((o) => {
               const d = addDays(today, o);
-              return <option key={d} value={d}>{o === 0 ? "Today" : o === -1 ? "Yesterday" : d}</option>;
+              return <option key={d} value={d}>{o === 0 ? "Today" : o === -1 ? "Yesterday" : niceDate(d)}</option>;
             })}
-          </select>
+          </Select>
           <span>·</span>
-          <input aria-label="Time" type="time" value={time} onChange={(e) => setTime(e.target.value)} className="bg-transparent text-ink-2 hover:text-ink outline-none num" />
+          <TimeInput variant="ghost" aria-label="Time" value={time} onValueChange={setTime} className="font-semibold" />
         </span>
       }
       footer={
@@ -162,7 +164,7 @@ export function QuickLogSheet() {
       }
     >
       <div className="flex flex-col gap-4">
-        <div className="flex gap-1.5 overflow-x-auto scrollbar-none -mx-5 px-5" role="radiogroup" aria-label="Meal">
+        <div className="flex gap-1.5 flex-wrap" role="radiogroup" aria-label="Meal">
           {(cats.data ?? []).map((c) => (
             <button key={c.id} role="radio" aria-checked={cat === c.id} onClick={() => setCat(c.id)}
               className={cn("pressable h-9 px-4 rounded-full text-[13px] font-semibold border whitespace-nowrap",
@@ -284,14 +286,14 @@ function DescribePane({ onAdd, onEstimate }: { onAdd: (l: (CartLine & { _food?: 
                     </div>
                   ) : (
                     <div className="grid grid-cols-[1fr_88px_110px] gap-2">
-                      <select aria-label="Matched food" className="field-input !h-9 text-[13px]" value={r.choice} onChange={(e) => update(i, { choice: Number(e.target.value), u: r.candidates[Number(e.target.value)].default_unit })}>
+                      <Select aria-label="Matched food" className="field-input !h-9 text-[13px]" value={r.choice} onChange={(e) => update(i, { choice: Number(e.target.value), u: r.candidates[Number(e.target.value)].default_unit })}>
                         {r.candidates.map((cand, j) => <option key={j} value={j}>{cand.name}{cand.kind === "recipe" ? " (recipe)" : ""}</option>)}
-                      </select>
+                      </Select>
                       <input aria-label="Quantity" inputMode="decimal" type="number" className="field-input !h-9 num text-center" value={r.q} aria-invalid={r.q === "" || undefined}
                         onChange={(e) => update(i, { q: e.target.value === "" ? "" : Number(e.target.value) })} placeholder="Qty" />
-                      <select aria-label="Unit" className="field-input !h-9 text-[13px]" value={r.u} onChange={(e) => update(i, { u: e.target.value })}>
+                      <Select aria-label="Unit" className="field-input !h-9 text-[13px]" value={r.u} onChange={(e) => update(i, { u: e.target.value })}>
                         {(c?.units ?? ["g"]).map((u) => <option key={u} value={u}>{unitLabel(u, 2)}</option>)}
-                      </select>
+                      </Select>
                     </div>
                   )}
                 </div>

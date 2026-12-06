@@ -54,7 +54,7 @@ export function draftPayload(d: FoodDraft) {
 export function FoodForm({ value, onChange, showErrors }: { value: FoodDraft; onChange: (d: FoodDraft) => void; showErrors: boolean }) {
   const cats = useFoodCategories();
   const errs = showErrors ? draftErrors(value) : {};
-  const set = (k: keyof FoodDraft) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => onChange({ ...value, [k]: e.target.value });
+  const set = (k: keyof FoodDraft) => (e: { target: { value: string } }) => onChange({ ...value, [k]: e.target.value });
   const atwater = Number(value.protein_g) * 4 + Number(value.carbs_g) * 4 + Number(value.fat_g) * 9;
   const [unitHint] = useState("e.g. piece, slice, cup, bowl");
   return (

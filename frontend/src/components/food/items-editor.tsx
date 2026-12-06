@@ -12,6 +12,7 @@ import { addN, emptyNutrients, kcal, scaleN, unitLabel } from "@/lib/format";
 import type { Food, Item, Nutrients, Recipe } from "@/lib/types";
 import { defaultPortion, nutrientsFor, stepFor } from "@/lib/units";
 import { FoodPicker } from "./food-picker";
+import { Select } from "@/components/ui/select";
 
 export type EditorItem = {
   key: string;
@@ -108,9 +109,8 @@ function Row({ it, onQty, onUnit, onRemove, compact }: { it: EditorItem; onQty: 
       </div>
       <div className="col-start-2 sm:col-start-auto flex gap-2 items-center">
         <NumberStepper size="sm" className="w-32" value={it.quantity} step={stepFor(it.unit)} onChange={onQty} ariaLabel={`Quantity of ${it.name}`} />
-        <select aria-label="Unit" value={it.unit} onChange={(e) => onUnit(e.target.value)} className="field-input !h-8 !w-auto text-[13px]">
-          {it.units.map((u) => <option key={u} value={u}>{unitLabel(u, 2)}</option>)}
-        </select>
+        <Select aria-label="Unit" value={it.unit} onValueChange={onUnit} className="!h-8 !w-[116px] !px-3 text-[13px]"
+          options={it.units.map((u) => ({ value: u, label: unitLabel(u, 2) }))} />
       </div>
       <span className="row-start-1 col-start-3 sm:row-start-auto sm:col-start-auto num text-[14px] text-right min-w-12">{n ? kcal(n.kcal) : "—"}</span>
       <Button size="icon-sm" variant="ghost" aria-label={`Remove ${it.name}`} onClick={onRemove} className="row-start-2 col-start-3 sm:row-start-auto sm:col-start-auto justify-self-end"><Trash size={14} /></Button>

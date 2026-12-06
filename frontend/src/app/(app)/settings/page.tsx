@@ -95,7 +95,7 @@ function ProfileSection() {
     current_weight_kg: p.current_weight_kg?.toString() ?? "", target_weight_kg: p.target_weight_kg?.toString() ?? "", goal: p.goal, activity_level: p.activity_level,
     unit_system: p.unit_system, timezone: p.timezone,
   });
-  const set = (k: keyof typeof f) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) => setF({ ...f, [k]: e.target.value });
+  const set = (k: keyof typeof f) => (e: { target: { value: string } }) => setF({ ...f, [k]: e.target.value });
   const submit = () => save.mutate({
     display_name: f.display_name, sex: f.sex as Profile["sex"], birth_date: f.birth_date || null, height_cm: Number(f.height_cm) || null,
     current_weight_kg: Number(f.current_weight_kg) || null, target_weight_kg: Number(f.target_weight_kg) || null, goal: f.goal, activity_level: f.activity_level,

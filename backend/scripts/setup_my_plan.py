@@ -123,6 +123,12 @@ def main(email: str) -> None:
             cats[slug] = ok(c.post(f"{API}/meal-categories", json={"name": name, "default_time": t, "position": pos}), f"category {name}")
     cat = {slug: cats[slug]["id"] for _, slug, _ in SLOTS}
 
+    # Household: Ammi shares lunch and dinner at 75% of my portion (no targets of her own).
+    ammi = {"name": "Ammi", "relation": "Mother", "portion_factor": 0.75, "sex": "female", "age": None,
+            "activity_level": "light", "meal_category_ids": [cat["lunch"], cat["dinner"]], "is_active": True}
+    current = {m["name"]: m["id"] for m in ok(c.get(f"{API}/household"), "household")}
+    ok(c.put(f"{API}/household/{current['Ammi']}", json=ammi) if "Ammi" in current else c.post(f"{API}/household", json=ammi), "household Ammi")
+
     food_cats = {fc["name"]: fc["id"] for fc in ok(c.get(f"{API}/food-categories"), "food categories")}
     mine = {f["name"]: f["id"] for f in ok(c.get(f"{API}/foods", params={"scope": "mine", "limit": 100}), "my foods")["items"]}
     custom = {}

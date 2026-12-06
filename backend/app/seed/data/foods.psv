@@ -1,0 +1,277 @@
+# NutriLoop seed foods. Pipe-separated. Values per 100 g of the food in the stated state.
+# Lists use ';'. servings = unit:grams. Carbohydrate includes fibre (USDA convention).
+# quality: reference = transcribed from cited table (rounded); estimate = recipe/label based.
+key|name|category|prep|basis|kcal|protein|carbs|fat|fiber|sugar|sodium_mg|source|quality|confidence|density|servings|aliases
+chicken-breast-raw|Chicken breast, skinless, raw|meat-poultry|raw|raw|120|22.5|0|2.6|0|0|45|USDA_SR|reference|high||piece:174|murgh breast;chicken fillet;chicken breast
+chicken-breast-cooked|Chicken breast, skinless, grilled/roasted|meat-poultry|grilled|cooked|165|31|0|3.6|0|0|74|USDA_SR|reference|high||piece:120|grilled chicken;chicken breast cooked;boiled chicken breast
+chicken-thigh-raw|Chicken thigh, skinless, raw|meat-poultry|raw|raw|121|19.7|0|4.1|0|0|86|USDA_SR|reference|high||piece:90|chicken leg raw
+chicken-thigh-cooked|Chicken thigh, skinless, roasted|meat-poultry|roasted|cooked|209|26|0|10.9|0|0|95|USDA_SR|reference|high||piece:70|chicken thigh
+chicken-drumstick-cooked|Chicken drumstick, skinless, roasted|meat-poultry|roasted|cooked|172|28.3|0|5.7|0|0|95|USDA_SR|reference|high||piece:45|drumstick;chicken leg piece
+chicken-whole-raw|Chicken, whole with skin, raw|meat-poultry|raw|raw|215|18.6|0|15.1|0|0|70|USDA_SR|reference|high|||chicken with skin;murgh
+chicken-mince-raw|Chicken mince, raw|meat-poultry|raw|raw|143|17.4|0|8.1|0|0|60|USDA_SR|reference|high|||chicken keema raw;ground chicken
+chicken-liver-raw|Chicken liver, raw|meat-poultry|raw|raw|119|16.9|0.7|4.8|0|0|71|USDA_SR|reference|high|||kaleji
+beef-mince-raw|Beef mince (80/20), raw|meat-poultry|raw|raw|254|17.2|0|20|0|0|66|USDA_SR|reference|high|||beef keema raw;ground beef;qeema
+beef-mince-lean-raw|Beef mince, lean (90/10), raw|meat-poultry|raw|raw|176|20|0|10|0|0|66|USDA_SR|reference|high|||lean beef mince;lean keema
+beef-mince-cooked|Beef mince (80/20), pan-browned|meat-poultry|cooked|cooked|272|25.9|0|17.9|0|0|81|USDA_SR|reference|high|||cooked beef mince;ground beef cooked
+beef-boneless-raw|Beef, boneless lean cuts, raw|meat-poultry|raw|raw|150|21.5|0|7|0|0|60|USDA_SR|reference|medium|||beef;gosht;beef meat;bara gosht
+beef-boneless-cooked|Beef, boneless lean cuts, cooked|meat-poultry|cooked|cooked|215|30.5|0|9.5|0|0|65|USDA_SR|reference|medium|||cooked beef;beef boiled
+goat-raw|Mutton (goat meat), raw|meat-poultry|raw|raw|109|20.6|0|2.3|0|0|82|USDA_SR|reference|high|||mutton;bakra gosht;goat;chhota gosht
+goat-cooked|Mutton (goat meat), roasted|meat-poultry|roasted|cooked|143|27.1|0|3|0|0|86|USDA_SR|reference|high|||cooked mutton;mutton boiled
+lamb-raw|Lamb, composite cuts, raw|meat-poultry|raw|raw|282|16.6|0|23.4|0|0|59|USDA_SR|reference|high|||lamb;dumba
+lamb-cooked|Lamb, composite cuts, roasted|meat-poultry|roasted|cooked|294|24.5|0|21|0|0|72|USDA_SR|reference|high|||cooked lamb;lamb chops
+beef-liver-raw|Beef liver, raw|meat-poultry|raw|raw|135|20.4|3.9|3.6|0|0|69|USDA_SR|reference|high|||beef kaleji
+turkey-breast-raw|Turkey breast, skinless, raw|meat-poultry|raw|raw|114|23.7|0|1.5|0|0|113|USDA_SR|reference|high|||turkey
+rohu-raw|Rohu fish, raw|fish-seafood|raw|raw|97|16.6|0|1.4|0|0|50|IFCT2017|reference|medium|||rahu;rohu;fish
+salmon-raw|Salmon (Atlantic, farmed), raw|fish-seafood|raw|raw|208|20.4|0|13.4|0|0|59|USDA_SR|reference|high|||salmon
+tuna-canned-water|Tuna, canned in water, drained|fish-seafood|prepared|as_sold|116|25.5|0|0.8|0|0|338|USDA_SR|reference|high||can:142|tuna;canned tuna
+tilapia-raw|Tilapia, raw|fish-seafood|raw|raw|96|20.1|0|1.7|0|0|52|USDA_SR|reference|high|||tilapia
+tilapia-cooked|Tilapia, baked|fish-seafood|baked|cooked|128|26.2|0|2.7|0|0|56|USDA_SR|reference|high|||cooked tilapia
+cod-raw|Cod, raw|fish-seafood|raw|raw|82|17.8|0|0.7|0|0|54|USDA_SR|reference|high|||cod;white fish
+mackerel-raw|Mackerel, raw|fish-seafood|raw|raw|205|18.6|0|13.9|0|0|90|USDA_SR|reference|high|||mackerel;bangra
+shrimp-raw|Shrimp/prawns, raw|fish-seafood|raw|raw|85|20.1|0|0.5|0|0|119|USDA_SR|reference|high|||prawns;jhinga;shrimp
+fish-fried-lahori|Fried fish (Lahori, besan batter)|fish-seafood|fried|cooked|230|17|10|13.5|1|0.5|420|NL_RECIPE|estimate|low||piece:80;serving:200|lahori fish;fried fish;machli fry
+egg-raw|Egg, whole, raw|eggs|raw|raw|143|12.6|0.7|9.5|0|0.4|142|USDA_SR|reference|high||piece:50|egg;anda;eggs
+egg-boiled|Egg, whole, hard-boiled|eggs|boiled|cooked|155|12.6|1.1|10.6|0|1.1|124|USDA_SR|reference|high||piece:50|boiled egg;ubla anda;hard boiled egg
+egg-fried|Egg, whole, fried|eggs|fried|cooked|196|13.6|0.8|14.8|0|0.4|207|USDA_SR|reference|high||piece:46|fried egg;anda fry
+egg-white-raw|Egg white, raw|eggs|raw|raw|52|10.9|0.7|0.2|0|0.7|166|USDA_SR|reference|high||piece:33|egg whites;safaidi
+egg-yolk-raw|Egg yolk, raw|eggs|raw|raw|322|15.9|3.6|26.5|0|0.6|48|USDA_SR|reference|high||piece:17|yolk;zardi
+omelette-plain|Omelette, plain (with oil)|eggs|fried|cooked|154|10.6|0.6|11.7|0|0.3|155|USDA_SR|reference|medium||serving:120|omelette;omelet;anda omelette
+milk-whole|Milk, whole (3.25%)|dairy|other|as_sold|61|3.2|4.8|3.3|0|4.8|43|USDA_SR|reference|high|1.03|glass:255;cup:244|milk;doodh;whole milk
+milk-lowfat|Milk, low-fat (2%)|dairy|other|as_sold|50|3.3|4.8|2|0|4.8|47|USDA_SR|reference|high|1.03|glass:255;cup:244|low fat milk;2% milk
+milk-skim|Milk, skimmed|dairy|other|as_sold|34|3.4|5|0.1|0|5|42|USDA_SR|reference|high|1.035|glass:255;cup:245|skim milk;fat free milk
+milk-buffalo|Milk, buffalo|dairy|other|as_sold|97|3.8|5.2|6.9|0|5.2|52|USDA_SR|reference|high|1.03|glass:255;cup:244|buffalo milk;bhains ka doodh
+yogurt-whole|Yogurt (dahi), plain whole milk|dairy|other|as_sold|61|3.5|4.7|3.3|0|4.7|46|USDA_SR|reference|high|1.03|cup:245;bowl:200|dahi;yogurt;curd;yoghurt
+yogurt-lowfat|Yogurt, plain low-fat|dairy|other|as_sold|63|5.3|7|1.6|0|7|70|USDA_SR|reference|high|1.03|cup:245;bowl:200|low fat yogurt;low fat dahi
+greek-yogurt-nonfat|Greek yogurt, plain non-fat|dairy|other|as_sold|59|10.2|3.6|0.4|0|3.2|36|USDA_SR|reference|high|1.05|cup:245;serving:170|greek yogurt;hung curd
+raita|Raita (yogurt with cucumber/mint)|dairy|prepared|as_sold|60|3|5|3|0.4|4|180|NL_RECIPE|estimate|medium|1.03|bowl:150;tbsp:15|raita
+lassi-sweet|Lassi, sweet|beverages|prepared|as_sold|90|2.9|14.5|2.5|0|14|40|NL_RECIPE|estimate|medium|1.05|glass:300|meethi lassi;sweet lassi;lassi
+lassi-salted|Lassi, salted|beverages|prepared|as_sold|45|2.2|3.2|2.5|0|3|200|NL_RECIPE|estimate|medium|1.03|glass:300|namkeen lassi;salty lassi;chaas
+cheese-cheddar|Cheese, cheddar|dairy|other|as_sold|403|24.9|1.3|33.1|0|0.5|621|USDA_SR|reference|high||slice:21|cheddar;cheese
+cheese-mozzarella|Cheese, mozzarella (whole milk)|dairy|other|as_sold|300|22.2|2.2|22.4|0|1|627|USDA_SR|reference|high||slice:28|mozzarella
+paneer|Paneer (cottage cheese, full fat)|dairy|other|as_sold|265|18.3|1.2|20.8|0|1.2|20|IFCT2017|reference|medium||piece:20|paneer;indian cottage cheese
+cottage-cheese|Cottage cheese, low-fat 2%|dairy|other|as_sold|84|11|4.3|2.3|0|4|321|USDA_SR|reference|high||cup:226|cottage cheese
+butter|Butter, salted|oils-fats|other|as_sold|717|0.9|0.1|81.1|0|0.1|643|USDA_SR|reference|high|0.911|tbsp:14.2;tsp:4.7|makkhan;butter
+ghee|Ghee (clarified butter)|oils-fats|other|as_sold|876|0.3|0|99.5|0|0|2|USDA_SR|reference|high|0.91|tbsp:12.8;tsp:4.3|desi ghee;ghee
+cream-heavy|Cream, heavy|dairy|other|as_sold|340|2.8|2.7|36.1|0|2.7|27|USDA_SR|reference|high|0.994|tbsp:15|cream;malai
+cream-cheese|Cream cheese|dairy|other|as_sold|342|5.9|4.1|34.2|0|3.2|321|USDA_SR|reference|high||tbsp:14.5|cream cheese
+condensed-milk|Condensed milk, sweetened|dairy|other|as_sold|321|7.9|54.4|8.7|0|54.4|127|USDA_SR|reference|high|1.28|tbsp:19|condensed milk
+milk-powder|Milk powder, whole|dairy|dried|as_sold|496|26.3|38.4|26.7|0|38.4|371|USDA_SR|reference|high||tbsp:7|powdered milk;milk powder;nido
+khoya|Khoya (dried whole milk)|dairy|prepared|as_sold|421|14.6|20.5|31.2|0|20.5|60|IFCT2017|reference|medium|||khoa;mawa
+ice-cream-vanilla|Ice cream, vanilla|sweets-snacks|other|as_sold|207|3.5|23.6|11|0.7|21.2|80|USDA_SR|reference|high||scoop:66;cup:132|ice cream
+whey-protein|Whey protein powder (typical)|packaged|dried|as_sold|390|78|7|5.5|0|4|200|LABEL_TYPICAL|estimate|medium||scoop:30|whey;protein powder;protein shake powder
+masoor-raw|Masoor daal (red lentils), dry|legumes|raw|raw|358|24.6|63.1|2.2|10.8|2|7|USDA_SR|reference|high||cup:192|masoor;red lentils;lal daal
+masoor-boiled|Lentils, boiled (no added fat)|legumes|boiled|cooked|116|9|20.1|0.4|7.9|1.8|2|USDA_SR|reference|high||cup:198;bowl:180|boiled lentils;plain daal
+moong-raw|Moong daal (mung beans), dry|legumes|raw|raw|347|23.9|62.6|1.2|16.3|6.6|15|USDA_SR|reference|high||cup:207|moong;mung;moong dal
+moong-boiled|Moong (mung beans), boiled|legumes|boiled|cooked|105|7|19.2|0.4|7.6|2|2|USDA_SR|reference|high||cup:202;bowl:180|boiled moong
+chana-dal-raw|Chana daal (split bengal gram), dry|legumes|raw|raw|364|21|61|5.5|11|8|24|IFCT2017|reference|medium||cup:200|chana dal;chana daal;split chickpeas
+chickpeas-raw|Chickpeas (kabuli chana), dry|legumes|raw|raw|378|20.5|63|6|12.2|10.7|24|USDA_SR|reference|high||cup:200|kabuli chana;safaid chanay;garbanzo
+chickpeas-boiled|Chickpeas (kabuli chana), boiled|legumes|boiled|cooked|164|8.9|27.4|2.6|7.6|4.8|7|USDA_SR|reference|high||cup:164;bowl:160|boiled chickpeas;chanay;cholay boiled
+kala-chana-raw|Black chickpeas (kala chana), dry|legumes|raw|raw|364|20|60|5|17|8|24|IFCT2017|reference|medium||cup:200|kala chana;black chana;desi chana
+kala-chana-boiled|Black chickpeas (kala chana), boiled|legumes|boiled|cooked|145|8.5|24|2.3|7.5|3|6|IFCT2017|reference|low||cup:164;bowl:160|boiled kala chana
+lobia-raw|Lobia (black-eyed beans), dry|legumes|raw|raw|336|23.5|60|1.3|10.6|6.9|16|USDA_SR|reference|high||cup:167|lobia;black eyed peas;cowpeas
+lobia-boiled|Lobia (black-eyed beans), boiled|legumes|boiled|cooked|116|7.7|20.8|0.5|6.5|3.3|4|USDA_SR|reference|high||cup:172;bowl:170|boiled lobia
+rajma-raw|Rajma (red kidney beans), dry|legumes|raw|raw|337|22.5|61.3|1.1|15.2|2.1|12|USDA_SR|reference|high||cup:184|rajma;kidney beans
+rajma-boiled|Rajma (red kidney beans), boiled|legumes|boiled|cooked|127|8.7|22.8|0.5|6.4|0.3|2|USDA_SR|reference|high||cup:177;bowl:170|boiled rajma
+mash-raw|Mash daal (urad, black gram), dry|legumes|raw|raw|341|25.2|59|1.6|18.3|0|38|USDA_SR|reference|high||cup:200|mash;urad;maash daal
+mash-boiled|Mash (urad), boiled|legumes|boiled|cooked|105|7.6|18.3|0.6|6.4|0|7|USDA_SR|reference|high||cup:180;bowl:180|boiled mash
+soybeans-raw|Soybeans, dry|legumes|raw|raw|446|36.5|30.2|19.9|9.3|7.3|2|USDA_SR|reference|high||cup:186|soybean;soya
+tofu-firm|Tofu, firm|legumes|prepared|as_sold|144|17.3|2.8|8.7|2.3|0.6|14|USDA_SR|reference|high||piece:85|tofu
+hummus|Hummus|legumes|prepared|as_sold|166|7.9|14.3|9.6|6|0.3|379|USDA_SR|reference|high||tbsp:15|hummus
+daal-masoor-dish|Daal masoor, home-cooked with tarka|desi-dishes|cooked|cooked|120|6.5|15|3.8|4|1|300|NL_RECIPE|estimate|medium||bowl:180;serving:200|daal;dal;masoor daal;lentil curry;daal chawal daal
+daal-chana-dish|Daal chana, home-cooked|desi-dishes|cooked|cooked|150|7.5|18|5|5|1.5|300|NL_RECIPE|estimate|medium||bowl:180;serving:200|chana daal curry;daal chana
+daal-mash-dish|Daal mash, home-cooked|desi-dishes|cooked|cooked|140|7|15|5.5|5|0.5|300|NL_RECIPE|estimate|medium||bowl:180;serving:200|mash ki daal;daal mash;urad dal
+daal-moong-dish|Daal moong, home-cooked|desi-dishes|cooked|cooked|110|6.5|14|3|4|1|280|NL_RECIPE|estimate|medium||bowl:180;serving:200|moong ki daal;daal moong
+cholay-dish|Cholay (chickpea curry)|desi-dishes|cooked|cooked|160|7|20|6|6|2|350|NL_RECIPE|estimate|medium||bowl:180;serving:200|chana masala;chole;cholay;chanay
+lobia-curry|Lobia curry|desi-dishes|cooked|cooked|140|6.5|17|5|5|1.5|320|NL_RECIPE|estimate|medium||bowl:180;serving:200|lobia salan;lobia curry
+rajma-curry|Rajma curry|desi-dishes|cooked|cooked|140|6.5|18|4.5|5.5|1.5|320|NL_RECIPE|estimate|medium||bowl:180;serving:200|rajma masala
+rice-white-raw|Rice, white basmati, dry|grains|raw|raw|360|7.5|79|0.6|1.3|0.1|1|USDA_SR|reference|high||cup:185|basmati;chawal;rice uncooked;white rice dry
+rice-white-cooked|Rice, white, boiled|grains|boiled|cooked|130|2.7|28.2|0.3|0.4|0.1|1|USDA_SR|reference|high||cup:158;bowl:180;plate:250|rice;chawal;boiled rice;plain rice;steamed rice
+rice-brown-raw|Rice, brown, dry|grains|raw|raw|367|7.5|76.2|3.2|3.6|0.7|4|USDA_SR|reference|high||cup:185|brown rice dry
+rice-brown-cooked|Rice, brown, boiled|grains|boiled|cooked|123|2.7|25.6|1|1.6|0.2|4|USDA_SR|reference|high||cup:195;bowl:180|brown rice
+biryani-chicken|Chicken biryani|desi-dishes|cooked|cooked|190|9|22|7|1.2|1.5|420|NL_RECIPE|estimate|medium||plate:350;serving:300|biryani;chicken biryani;biriyani
+pulao-beef|Beef pulao|desi-dishes|cooked|cooked|175|8|22|6|0.8|0.8|380|NL_RECIPE|estimate|medium||plate:350;serving:300|beef pulao;pulao;yakhni pulao
+pulao-chicken|Chicken pulao|desi-dishes|cooked|cooked|165|8|22|5|0.8|0.8|380|NL_RECIPE|estimate|medium||plate:350;serving:300|chicken pulao;murgh pulao
+pulao-vegetable|Vegetable pulao|desi-dishes|cooked|cooked|150|3|24|5|1.5|1.5|330|NL_RECIPE|estimate|medium||plate:300;serving:250|veg pulao;matar pulao
+khichdi|Khichdi (rice & moong)|desi-dishes|cooked|cooked|120|4.5|19|3|2|0.5|280|NL_RECIPE|estimate|medium||bowl:200;serving:250|khichri;khichdi
+oats-raw|Oats, rolled, dry|pasta-cereals|raw|raw|379|13.2|67.7|6.5|10.1|1|6|USDA_SR|reference|high||cup:81;tbsp:5|oats;oatmeal;jai
+oats-porridge|Oat porridge (made with water)|pasta-cereals|boiled|cooked|71|2.5|12|1.5|1.7|0.3|4|USDA_SR|reference|high||bowl:234;cup:234|porridge;daliya oats
+bulgur-raw|Daliya (bulgur / broken wheat), dry|grains|raw|raw|342|12.3|75.9|1.3|12.5|0.4|17|USDA_SR|reference|high||cup:140|daliya;dalia;bulgur;broken wheat
+bulgur-cooked|Daliya (bulgur), cooked|grains|boiled|cooked|83|3.1|18.6|0.2|4.5|0.1|5|USDA_SR|reference|high||cup:182;bowl:180|cooked daliya
+quinoa-raw|Quinoa, dry|grains|raw|raw|368|14.1|64.2|6.1|7|0|5|USDA_SR|reference|high||cup:170|quinoa
+quinoa-cooked|Quinoa, cooked|grains|boiled|cooked|120|4.4|21.3|1.9|2.8|0.9|7|USDA_SR|reference|high||cup:185|cooked quinoa
+corn-flakes|Corn flakes|pasta-cereals|prepared|as_sold|357|7.5|84|0.4|3.3|9.5|729|USDA_SR|reference|high||cup:28|cornflakes;cereal
+muesli|Muesli (unsweetened, typical)|pasta-cereals|prepared|as_sold|363|9.7|66|5.9|7.3|15|25|LABEL_TYPICAL|estimate|medium||cup:85|muesli;granola unsweetened
+atta|Wheat flour, whole (atta)|flours|raw|raw|340|13.2|72|2.5|10.7|0.4|2|USDA_SR|reference|high||cup:120;tbsp:8|atta;whole wheat flour;chakki atta
+maida|Wheat flour, white (maida)|flours|raw|raw|364|10.3|76.3|1|2.7|0.3|2|USDA_SR|reference|high||cup:125;tbsp:8|maida;all purpose flour;white flour
+besan|Chickpea flour (besan)|flours|raw|raw|387|22.4|57.8|6.7|10.8|10.9|64|USDA_SR|reference|high||cup:92;tbsp:6|besan;gram flour
+sooji|Semolina (sooji)|flours|raw|raw|360|12.7|72.8|1.1|3.9|0|1|USDA_SR|reference|high||cup:167;tbsp:10|sooji;suji;semolina
+makki-atta|Cornmeal, whole grain (makki atta)|flours|raw|raw|362|8.1|76.9|3.6|7.3|0.6|35|USDA_SR|reference|high||cup:122|makki ka atta;corn flour;cornmeal
+roti|Chapati / roti, whole wheat (no fat)|breads|baked|cooked|245|8.8|50.4|1.7|7.5|1.5|5|NL_RECIPE|estimate|medium||piece:40|roti;chapati;chapatti;phulka;rotti;chapatis
+roti-ghee|Chapati with ghee|breads|baked|cooked|300|8.3|46.5|8.5|7|1.4|5|NL_RECIPE|estimate|medium||piece:45|roti with ghee;chupri roti;ghee wali roti
+tandoori-roti|Tandoori roti|breads|baked|cooked|270|9|54|1.5|3.5|1.5|380|NL_RECIPE|estimate|medium||piece:100|tandoori roti;naan roti;khamiri roti
+paratha|Paratha, plain|breads|fried|cooked|322|7.5|45|12.5|5|1.5|300|NL_RECIPE|estimate|medium||piece:80|paratha;parotta;parantha
+aloo-paratha|Aloo paratha|breads|fried|cooked|260|5.5|36|10.5|3.5|1.5|350|NL_RECIPE|estimate|medium||piece:120|aloo paratha;potato paratha
+naan|Naan, plain|breads|baked|cooked|291|9.6|50.4|5.7|2.2|3.6|465|USDA_SR|reference|medium||piece:90|naan;nan
+naan-garlic|Garlic naan|breads|baked|cooked|300|8.5|48|8|2|3|480|NL_RECIPE|estimate|low||piece:100|garlic naan;roghni naan
+puri|Puri (deep-fried)|breads|fried|cooked|345|7|42|17|3.5|1|300|NL_RECIPE|estimate|medium||piece:25|puri;poori
+bread-white|Bread, white|breads|baked|as_sold|266|7.6|50.6|3.3|2.4|5.3|490|USDA_SR|reference|high||slice:25|white bread;double roti;bread
+bread-wholewheat|Bread, whole wheat|breads|baked|as_sold|252|12.4|42.7|3.5|6|4.4|450|USDA_SR|reference|high||slice:32|brown bread;whole wheat bread
+bun|Burger bun|breads|baked|as_sold|279|9.5|50|4.3|2.2|5.5|480|USDA_SR|reference|high||piece:52|bun;burger bun
+pita|Pita bread, white|breads|baked|as_sold|275|9.1|55.7|1.2|2.2|1.3|536|USDA_SR|reference|high||piece:60|pita;pitta
+tortilla|Tortilla, flour|breads|baked|as_sold|304|8|50.4|8|3.5|2.5|630|USDA_SR|reference|high||piece:45|tortilla;wrap
+rusk|Rusk (cake rusk / papay)|breads|baked|as_sold|410|9|70|10|2.5|15|350|LABEL_TYPICAL|estimate|medium||piece:12|rusk;papay;cake rusk
+pasta-dry|Pasta, dry|pasta-cereals|raw|raw|371|13|74.7|1.5|3.2|2.7|6|USDA_SR|reference|high||cup:100|pasta;macaroni;spaghetti dry
+pasta-cooked|Pasta, boiled|pasta-cereals|boiled|cooked|158|5.8|30.9|0.9|1.8|0.6|1|USDA_SR|reference|high||cup:140;plate:250|cooked pasta;spaghetti;macaroni cooked
+pasta-wholewheat-cooked|Pasta, whole wheat, boiled|pasta-cereals|boiled|cooked|149|6|30.1|1.7|3.9|0.8|4|USDA_SR|reference|high||cup:140|whole wheat pasta
+noodles-instant|Instant noodles with seasoning, dry|pasta-cereals|dried|as_sold|440|9.5|63|17|2.5|2|1800|LABEL_TYPICAL|estimate|medium||packet:70|instant noodles;noodles;maggi
+vermicelli|Vermicelli (seviyan), dry|pasta-cereals|raw|raw|356|11|75|1|3|2|5|LABEL_TYPICAL|estimate|medium||cup:90|seviyan;sewaiyan;vermicelli
+potato-raw|Potato, raw|vegetables|raw|raw|77|2|17.5|0.1|2.1|0.8|6|USDA_SR|reference|high||piece:170|aloo;potato;potatoes
+potato-boiled|Potato, boiled, no skin|vegetables|boiled|cooked|86|1.7|20|0.1|1.8|0.9|5|USDA_SR|reference|high||piece:135;cup:156|boiled potato;ubla aloo
+sweet-potato-raw|Sweet potato, raw|vegetables|raw|raw|86|1.6|20.1|0.1|3|4.2|55|USDA_SR|reference|high||piece:130|shakarkandi;sweet potato
+onion-raw|Onion, raw|vegetables|raw|raw|40|1.1|9.3|0.1|1.7|4.2|4|USDA_SR|reference|high||piece:110|pyaz;piyaz;onion
+tomato-raw|Tomato, raw|vegetables|raw|raw|18|0.9|3.9|0.2|1.2|2.6|5|USDA_SR|reference|high||piece:123|tamatar;tomato
+cucumber-raw|Cucumber, raw|vegetables|raw|raw|16|0.7|3.6|0.1|0.5|1.7|2|USDA_SR|reference|high||piece:200|kheera;cucumber
+carrot-raw|Carrot, raw|vegetables|raw|raw|41|0.9|9.6|0.2|2.8|4.7|69|USDA_SR|reference|high||piece:61|gajar;carrot
+spinach-raw|Spinach, raw|vegetables|raw|raw|23|2.9|3.6|0.4|2.2|0.4|79|USDA_SR|reference|high||cup:30|palak;spinach
+spinach-boiled|Spinach, boiled|vegetables|boiled|cooked|23|3|3.8|0.3|2.4|0.4|70|USDA_SR|reference|high||cup:180|cooked palak
+cauliflower-raw|Cauliflower, raw|vegetables|raw|raw|25|1.9|5|0.3|2|1.9|30|USDA_SR|reference|high||cup:107|gobi;phool gobi;cauliflower
+cabbage-raw|Cabbage, raw|vegetables|raw|raw|25|1.3|5.8|0.1|2.5|3.2|18|USDA_SR|reference|high||cup:89|band gobi;cabbage
+okra-raw|Okra, raw|vegetables|raw|raw|33|1.9|7.5|0.2|3.2|1.5|7|USDA_SR|reference|high||cup:100|bhindi;okra;lady finger
+eggplant-raw|Eggplant, raw|vegetables|raw|raw|25|1|5.9|0.2|3|3.5|2|USDA_SR|reference|high||piece:300|baingan;brinjal;aubergine
+peas-raw|Green peas, raw|vegetables|raw|raw|81|5.4|14.5|0.4|5.7|5.7|5|USDA_SR|reference|high||cup:145|matar;peas
+bitter-gourd-raw|Bitter gourd, raw|vegetables|raw|raw|17|1|3.7|0.2|2.8|0|5|USDA_SR|reference|high||piece:120|karela;bitter melon
+bottle-gourd-raw|Bottle gourd, raw|vegetables|raw|raw|14|0.6|3.4|0|0.5|0|2|USDA_SR|reference|high|||lauki;ghiya;kaddu;bottle gourd
+turnip-raw|Turnip, raw|vegetables|raw|raw|28|0.9|6.4|0.1|1.8|3.8|67|USDA_SR|reference|high||piece:120|shaljam;turnip
+radish-raw|Radish, raw|vegetables|raw|raw|16|0.7|3.4|0.1|1.6|1.9|39|USDA_SR|reference|high||piece:100|mooli;radish
+green-chili|Green chili, raw|vegetables|raw|raw|40|2|9.5|0.2|1.5|5.1|7|USDA_SR|reference|high||piece:5|hari mirch;green chilli
+capsicum-raw|Capsicum (green bell pepper), raw|vegetables|raw|raw|20|0.9|4.6|0.2|1.7|2.4|3|USDA_SR|reference|high||piece:120|shimla mirch;bell pepper;capsicum
+broccoli-raw|Broccoli, raw|vegetables|raw|raw|34|2.8|6.6|0.4|2.6|1.7|33|USDA_SR|reference|high||cup:91|broccoli
+lettuce-raw|Lettuce, iceberg|vegetables|raw|raw|14|0.9|3|0.1|1.2|2|10|USDA_SR|reference|high||cup:72|lettuce;salad patta
+mushroom-raw|Mushrooms, white, raw|vegetables|raw|raw|22|3.1|3.3|0.3|1|2|5|USDA_SR|reference|high||cup:70|mushroom;khumbi
+corn-sweet-raw|Sweet corn, raw|vegetables|raw|raw|86|3.3|19|1.4|2.7|6.3|15|USDA_SR|reference|high||piece:90;cup:145|makai;bhutta;sweet corn
+garlic|Garlic, raw|vegetables|raw|raw|149|6.4|33.1|0.5|2.1|1|17|USDA_SR|reference|high||piece:3|lehsan;garlic
+ginger|Ginger, raw|vegetables|raw|raw|80|1.8|17.8|0.8|2|1.7|13|USDA_SR|reference|high||tsp:2;tbsp:6|adrak;ginger
+coriander-leaves|Coriander leaves, raw|vegetables|raw|raw|23|2.1|3.7|0.5|2.8|0.9|46|USDA_SR|reference|high||tbsp:1|dhania;cilantro
+mint-leaves|Mint leaves, raw|vegetables|raw|raw|44|3.3|8.4|0.7|6.8|0|31|USDA_SR|reference|high||tbsp:1.5|podina;pudina;mint
+lemon|Lemon, raw|fruits|raw|raw|29|1.1|9.3|0.3|2.8|2.5|2|USDA_SR|reference|high||piece:58|nimbu;lemon;lime
+sabzi-mixed|Mixed vegetable sabzi|desi-dishes|cooked|cooked|95|2.5|9|5.5|3|3|300|NL_RECIPE|estimate|medium||bowl:180;serving:200|sabzi;mix sabzi;vegetable curry;tarkari
+aloo-gobi|Aloo gobi|desi-dishes|cooked|cooked|105|2.5|12|5.5|3|2.5|300|NL_RECIPE|estimate|medium||bowl:180;serving:200|aloo gobi
+bhindi-masala|Bhindi masala|desi-dishes|cooked|cooked|110|2.3|9.5|7.5|3.5|2.5|300|NL_RECIPE|estimate|medium||bowl:150;serving:180|bhindi;bhindi masala;okra curry
+saag|Sarson ka saag|desi-dishes|cooked|cooked|90|3|6.5|6|3.5|1.5|300|NL_RECIPE|estimate|medium||bowl:180;serving:200|saag;sarson ka saag
+baingan-bharta|Baingan bharta|desi-dishes|cooked|cooked|100|2|8.5|7|3.5|4|300|NL_RECIPE|estimate|medium||bowl:150;serving:180|bharta;baingan bharta
+palak-paneer|Palak paneer|desi-dishes|cooked|cooked|165|7.5|6|12.5|2|2|320|NL_RECIPE|estimate|medium||bowl:180;serving:200|palak paneer;saag paneer
+aloo-sabzi|Aloo bhujia / aloo sabzi|desi-dishes|cooked|cooked|120|2|15|6|2|1|300|NL_RECIPE|estimate|medium||bowl:150;serving:180|aloo ki sabzi;aloo bhujia;potato curry
+kachumber|Kachumber salad|vegetables|raw|raw|20|0.9|4.3|0.2|1.3|2.5|60|NL_RECIPE|estimate|medium||bowl:120|salad;kachumber;green salad
+banana|Banana|fruits|raw|raw|89|1.1|22.8|0.3|2.6|12.2|1|USDA_SR|reference|high||piece:118|kela;banana;bananas
+apple|Apple|fruits|raw|raw|52|0.3|13.8|0.2|2.4|10.4|1|USDA_SR|reference|high||piece:182|seb;apple;apples
+mango|Mango|fruits|raw|raw|60|0.8|15|0.4|1.6|13.7|1|USDA_SR|reference|high||piece:200;cup:165|aam;mango
+orange|Orange|fruits|raw|raw|47|0.9|11.8|0.1|2.4|9.4|0|USDA_SR|reference|high||piece:131|malta;orange
+kinnow|Kinnow / mandarin|fruits|raw|raw|53|0.8|13.3|0.3|1.8|10.6|2|USDA_SR|reference|high||piece:88|kinnow;mandarin;tangerine
+guava|Guava|fruits|raw|raw|68|2.6|14.3|1|5.4|8.9|2|USDA_SR|reference|high||piece:55|amrood;guava
+grapes|Grapes|fruits|raw|raw|69|0.7|18.1|0.2|0.9|15.5|2|USDA_SR|reference|high||cup:151|angoor;grapes
+watermelon|Watermelon|fruits|raw|raw|30|0.6|7.6|0.2|0.4|6.2|1|USDA_SR|reference|high||cup:152;slice:280|tarbooz;watermelon
+melon|Melon (cantaloupe / sarda)|fruits|raw|raw|34|0.8|8.2|0.2|0.9|7.9|16|USDA_SR|reference|high||cup:160|kharbooza;sarda;melon;cantaloupe
+papaya|Papaya|fruits|raw|raw|43|0.5|10.8|0.3|1.7|7.8|8|USDA_SR|reference|high||cup:145|papita;papaya
+pomegranate|Pomegranate|fruits|raw|raw|83|1.7|18.7|1.2|4|13.7|3|USDA_SR|reference|high||piece:282;cup:174|anar;pomegranate
+dates-medjool|Dates, medjool|fruits|dried|as_sold|277|1.8|75|0.2|6.7|66.5|1|USDA_SR|reference|high||piece:24|khajoor;dates;khajur
+dates-small|Dates, deglet noor|fruits|dried|as_sold|282|2.5|75|0.4|8|63.4|2|USDA_SR|reference|high||piece:7|small dates;chuara
+pear|Pear|fruits|raw|raw|57|0.4|15.2|0.1|3.1|9.8|1|USDA_SR|reference|high||piece:178|nashpati;pear
+peach|Peach|fruits|raw|raw|39|0.9|9.5|0.3|1.5|8.4|0|USDA_SR|reference|high||piece:150|aaru;peach
+strawberry|Strawberries|fruits|raw|raw|32|0.7|7.7|0.3|2|4.9|1|USDA_SR|reference|high||cup:152;piece:12|strawberry;strawberries
+pineapple|Pineapple|fruits|raw|raw|50|0.5|13.1|0.1|1.4|9.9|1|USDA_SR|reference|high||cup:165|ananas;pineapple
+apricot-dried|Apricots, dried|fruits|dried|as_sold|241|3.4|62.6|0.5|7.3|53.4|10|USDA_SR|reference|high||piece:7|khubani;khurmani;dried apricot
+raisins|Raisins|fruits|dried|as_sold|299|3.1|79.2|0.5|3.7|59.2|11|USDA_SR|reference|high||tbsp:9;cup:145|kishmish;raisins
+avocado|Avocado|fruits|raw|raw|160|2|8.5|14.7|6.7|0.7|7|USDA_SR|reference|high||piece:150|avocado;butter fruit
+lychee|Lychee|fruits|raw|raw|66|0.8|16.5|0.4|1.3|15.2|1|USDA_SR|reference|high||piece:10|leechi;lychee
+blueberries|Blueberries|fruits|raw|raw|57|0.7|14.5|0.3|2.4|10|1|USDA_SR|reference|high||cup:148|blueberry;blueberries
+fruit-chaat|Fruit chaat|fruits|prepared|as_sold|75|1|18|0.3|2|14|60|NL_RECIPE|estimate|medium||bowl:200|fruit chaat;fruit salad
+almonds|Almonds|nuts-seeds|raw|raw|579|21.2|21.6|49.9|12.5|4.4|1|USDA_SR|reference|high||piece:1.2;handful:28|badam;almonds;almond
+walnuts|Walnuts|nuts-seeds|raw|raw|654|15.2|13.7|65.2|6.7|2.6|2|USDA_SR|reference|high||piece:4;handful:28|akhrot;walnut;walnuts
+peanuts-raw|Peanuts, raw|nuts-seeds|raw|raw|567|25.8|16.1|49.2|8.5|4.7|18|USDA_SR|reference|high||handful:28|moongphali;peanuts;groundnuts
+peanuts-roasted|Peanuts, dry-roasted, salted|nuts-seeds|roasted|as_sold|585|24.4|21.3|49.7|8.4|4.2|410|USDA_SR|reference|high||handful:28|roasted peanuts;salted peanuts
+peanut-butter|Peanut butter, smooth|nuts-seeds|prepared|as_sold|588|25.1|20|50.4|6|9.2|459|USDA_SR|reference|high||tbsp:16;tsp:5|peanut butter
+cashews|Cashews|nuts-seeds|raw|raw|553|18.2|30.2|43.9|3.3|5.9|12|USDA_SR|reference|high||piece:1.6;handful:28|kaju;cashew;cashews
+pistachios|Pistachios|nuts-seeds|raw|raw|560|20.2|27.2|45.3|10.6|7.7|1|USDA_SR|reference|high||handful:28|pista;pistachio;pistachios
+chia-seeds|Chia seeds|nuts-seeds|dried|as_sold|486|16.5|42.1|30.7|34.4|0|16|USDA_SR|reference|high||tbsp:12|chia
+flaxseed|Flaxseed|nuts-seeds|dried|as_sold|534|18.3|28.9|42.2|27.3|1.6|30|USDA_SR|reference|high||tbsp:10|alsi;flaxseed;linseed
+pumpkin-seeds|Pumpkin seeds|nuts-seeds|dried|as_sold|559|30.2|10.7|49.1|6|1.4|7|USDA_SR|reference|high||tbsp:9;handful:28|kaddu ke beej;pumpkin seeds
+sunflower-seeds|Sunflower seeds|nuts-seeds|dried|as_sold|584|20.8|20|51.5|8.6|2.6|9|USDA_SR|reference|high||tbsp:9|sunflower seeds
+sesame-seeds|Sesame seeds|nuts-seeds|dried|as_sold|573|17.7|23.5|49.7|11.8|0.3|11|USDA_SR|reference|high||tbsp:9|til;sesame
+coconut-fresh|Coconut, fresh|nuts-seeds|raw|raw|354|3.3|15.2|33.5|9|6.2|20|USDA_SR|reference|high||cup:80|nariyal;coconut
+coconut-desiccated|Coconut, desiccated|nuts-seeds|dried|as_sold|660|6.9|23.7|64.5|16.3|7.4|37|USDA_SR|reference|high||tbsp:5|desiccated coconut;khopra
+oil-vegetable|Vegetable / canola oil|oils-fats|other|as_sold|884|0|0|100|0|0|0|USDA_SR|reference|high|0.92|tbsp:13.6;tsp:4.5|oil;cooking oil;canola oil;sunflower oil;tel
+oil-olive|Olive oil|oils-fats|other|as_sold|884|0|0|100|0|0|2|USDA_SR|reference|high|0.91|tbsp:13.5;tsp:4.5|olive oil;zaitoon ka tel
+oil-mustard|Mustard oil|oils-fats|other|as_sold|884|0|0|100|0|0|0|USDA_SR|reference|high|0.91|tbsp:14;tsp:4.6|sarson ka tel;mustard oil
+banaspati|Vegetable ghee (banaspati / shortening)|oils-fats|other|as_sold|884|0|0|100|0|0|0|USDA_SR|reference|high|0.9|tbsp:12.8;tsp:4.3|banaspati;dalda;vegetable ghee
+mayonnaise|Mayonnaise|oils-fats|prepared|as_sold|680|1|0.6|74.9|0|0.6|635|USDA_SR|reference|high||tbsp:13.8|mayo;mayonnaise
+salt|Salt, table|spices-condiments|other|as_sold|0|0|0|0|0|0|38758|USDA_SR|reference|high||tsp:6;pinch:0.4|namak;salt
+sugar|Sugar, white|spices-condiments|other|as_sold|387|0|100|0|0|99.8|1|USDA_SR|reference|high||tsp:4.2;tbsp:12.5;cup:200|cheeni;sugar
+sugar-brown|Sugar, brown|spices-condiments|other|as_sold|380|0.1|98.1|0|0|97|28|USDA_SR|reference|high||tsp:4.6;tbsp:13.8|brown sugar;shakkar
+gur|Jaggery (gur)|spices-condiments|other|as_sold|380|0.4|97|0.1|0|85|30|IFCT2017|reference|medium||piece:20;tbsp:15|gur;jaggery;gurr
+honey|Honey|spices-condiments|other|as_sold|304|0.3|82.4|0|0.2|82.1|4|USDA_SR|reference|high|1.42|tbsp:21;tsp:7|shehad;honey
+turmeric|Turmeric, ground|spices-condiments|dried|as_sold|312|9.7|67.1|3.3|22.7|3.2|27|USDA_SR|reference|high||tsp:3|haldi;turmeric
+chili-powder|Red chili powder|spices-condiments|dried|as_sold|282|13.5|49.7|14.3|34.8|7.2|2867|USDA_SR|reference|medium||tsp:2.7|lal mirch;red chilli powder
+cumin|Cumin seeds|spices-condiments|dried|as_sold|375|17.8|44.2|22.3|10.5|2.3|168|USDA_SR|reference|high||tsp:2|zeera;jeera;cumin
+black-pepper|Black pepper|spices-condiments|dried|as_sold|251|10.4|64|3.3|25.3|0.6|20|USDA_SR|reference|high||tsp:2.3|kali mirch;black pepper
+coriander-seed|Coriander seeds|spices-condiments|dried|as_sold|298|12.4|55|17.8|41.9|0|35|USDA_SR|reference|high||tsp:1.8|dhania powder;coriander powder
+ketchup|Ketchup|spices-condiments|prepared|as_sold|101|1|27.4|0.1|0.3|22.8|907|USDA_SR|reference|high||tbsp:17|ketchup;tomato sauce
+soy-sauce|Soy sauce|spices-condiments|prepared|as_sold|53|8.1|4.9|0.6|0.8|0.4|5493|USDA_SR|reference|high|1.15|tbsp:16;tsp:5.3|soya sauce;soy sauce
+imli-chutney|Imli (tamarind) chutney|spices-condiments|prepared|as_sold|230|1|57|0.3|2|45|300|NL_RECIPE|estimate|medium||tbsp:20|imli chutney;tamarind sauce
+green-chutney|Green chutney (mint & coriander)|spices-condiments|prepared|as_sold|40|2|6|1|3|2|400|NL_RECIPE|estimate|medium||tbsp:15|hari chutney;mint chutney;podina chutney
+achar|Achar (mixed pickle in oil)|spices-condiments|prepared|as_sold|190|1.5|7|17.5|2.5|2|2000|NL_RECIPE|estimate|low||tbsp:15;tsp:5|achar;pickle;achaar
+chicken-karahi|Chicken karahi|desi-dishes|cooked|cooked|175|15|4|11|1|2|450|NL_RECIPE|estimate|medium||serving:250;bowl:200|karahi;chicken karahi;murgh karahi
+chicken-curry|Chicken salan (curry)|desi-dishes|cooked|cooked|150|13|4.5|9|1|2|420|NL_RECIPE|estimate|medium||serving:250;bowl:200|chicken curry;chicken salan;murgh salan;salan
+chicken-tikka|Chicken tikka (boneless, grilled)|desi-dishes|grilled|cooked|165|25|3|6|0.5|1.5|500|NL_RECIPE|estimate|medium||piece:30;serving:150|chicken tikka;tikka;boti
+tandoori-chicken|Tandoori chicken (with bone, edible part)|desi-dishes|grilled|cooked|165|24|3|6.5|0.5|1.5|500|NL_RECIPE|estimate|medium||piece:120|tandoori chicken;chicken tandoori
+chicken-qorma|Chicken qorma|desi-dishes|cooked|cooked|200|13.5|4.5|14.5|0.8|2|430|NL_RECIPE|estimate|medium||serving:250;bowl:200|chicken korma;qorma;korma
+mutton-qorma|Mutton qorma|desi-dishes|cooked|cooked|225|14.5|4|17|0.8|2|430|NL_RECIPE|estimate|medium||serving:250;bowl:200|mutton korma;mutton qorma
+mutton-karahi|Mutton karahi|desi-dishes|cooked|cooked|210|16|3.5|14.5|1|2|450|NL_RECIPE|estimate|medium||serving:250;bowl:200|mutton karahi;gosht karahi
+nihari|Beef nihari|desi-dishes|cooked|cooked|185|13|5|13|0.5|1|480|NL_RECIPE|estimate|medium||serving:250;bowl:200|nihari;nahari
+haleem|Haleem|desi-dishes|cooked|cooked|135|9|13|5.5|3|1|400|NL_RECIPE|estimate|medium||serving:250;bowl:200|haleem;daleem
+aloo-gosht|Aloo gosht|desi-dishes|cooked|cooked|150|10|7|9.5|1.2|1.5|400|NL_RECIPE|estimate|medium||serving:250;bowl:200|aloo gosht;potato meat curry
+keema|Keema (beef mince curry)|desi-dishes|cooked|cooked|220|16|4|15.5|1|1.5|420|NL_RECIPE|estimate|medium||serving:200;bowl:180|keema;qeema;mince curry
+keema-matar|Keema matar|desi-dishes|cooked|cooked|190|14|7|12|2.5|2|420|NL_RECIPE|estimate|medium||serving:200;bowl:180|keema matar;qeema matar
+seekh-kabab|Seekh kabab (beef, grilled)|desi-dishes|grilled|cooked|240|18|4|17|0.5|1|550|NL_RECIPE|estimate|medium||piece:50|seekh kabab;seekh kebab;kabab
+shami-kabab|Shami kabab|desi-dishes|fried|cooked|230|15|12|13.5|2.5|1|450|NL_RECIPE|estimate|medium||piece:45|shami kabab;shami kebab
+chapli-kabab|Chapli kabab|desi-dishes|fried|cooked|290|17|7|21.5|1.5|1.5|550|NL_RECIPE|estimate|low||piece:120|chapli kabab;chapli kebab
+paratha-roll|Chicken paratha roll|fast-food|prepared|cooked|245|11|26|10.5|1.5|2|520|NL_RECIPE|estimate|low||piece:220|paratha roll;chicken roll;roll
+shawarma|Chicken shawarma wrap|fast-food|prepared|cooked|210|12|22|8.5|1.5|2.5|560|NL_RECIPE|estimate|low||piece:250|shawarma;chicken shawarma
+burger-beef|Beef burger (fast food)|fast-food|prepared|cooked|255|13|26|11|1.5|5|500|NL_RECIPE|estimate|low||piece:200|burger;beef burger;hamburger
+burger-zinger|Zinger (crispy chicken) burger|fast-food|fried|cooked|265|12|27|12.5|1.5|4.5|600|NL_RECIPE|estimate|low||piece:230|zinger;zinger burger;chicken burger
+pizza-cheese|Pizza, cheese, regular crust|fast-food|baked|cooked|266|11.4|33.3|9.7|2.3|3.6|598|USDA_SR|reference|medium||slice:107|pizza;cheese pizza
+fries|French fries (fast food)|fast-food|fried|cooked|312|3.4|41.4|14.7|3.8|0.3|210|USDA_SR|reference|high||serving:117|fries;chips;french fries
+nuggets|Chicken nuggets, fried|fast-food|fried|cooked|296|15.3|15.6|19|0.9|0.4|600|USDA_SR|reference|medium||piece:16|nuggets;chicken nuggets
+samosa|Samosa (aloo, fried)|fast-food|fried|cooked|290|5|31|16.5|2.5|1.5|420|NL_RECIPE|estimate|medium||piece:60|samosa;samosay
+pakora|Pakora (besan, fried)|fast-food|fried|cooked|315|7.5|28|19.5|4|2|450|NL_RECIPE|estimate|medium||piece:20|pakora;pakoray;bhajia
+dahi-baray|Dahi baray|fast-food|fried|cooked|165|5.5|20|7|2|6|380|NL_RECIPE|estimate|low||piece:80|dahi bhalla;dahi baray;dahi vada
+chana-chaat|Chana chaat|fast-food|prepared|as_sold|140|6|22|3|5|4|380|NL_RECIPE|estimate|medium||bowl:200|chaat;chana chaat
+halwa-sooji|Sooji halwa|sweets-snacks|cooked|cooked|380|4.5|52|17.5|1|30|60|NL_RECIPE|estimate|medium||bowl:120;tbsp:20|halwa;sooji halwa
+kheer|Kheer (rice pudding)|sweets-snacks|cooked|cooked|140|3.8|21|4.5|0.2|14|50|NL_RECIPE|estimate|medium||bowl:150|kheer;rice pudding
+gulab-jamun|Gulab jamun|sweets-snacks|fried|cooked|320|4.5|50|11.5|0.5|40|70|NL_RECIPE|estimate|medium||piece:40|gulab jamun;gulabjamun
+jalebi|Jalebi|sweets-snacks|fried|cooked|375|2.5|60|14|0.5|45|30|NL_RECIPE|estimate|medium||piece:30|jalebi;jalaybi
+barfi|Barfi (milk)|sweets-snacks|prepared|as_sold|420|8|55|19|0.3|48|80|NL_RECIPE|estimate|medium||piece:30|barfi;burfi;mithai
+biscuits-sweet|Biscuits, sweet (tea biscuits)|packaged|baked|as_sold|470|7|70|18|2|25|350|LABEL_TYPICAL|estimate|medium||piece:8|biscuit;biscuits;cookies
+biscuits-digestive|Digestive biscuits|packaged|baked|as_sold|480|7|64|21|3.5|17|450|LABEL_TYPICAL|estimate|medium||piece:15|digestive;digestive biscuit
+chips-potato|Potato chips (crisps)|packaged|fried|as_sold|536|7|52.9|34.6|4.4|0.3|525|USDA_SR|reference|high||packet:30|chips;crisps;lays
+nimko|Nimko / namkeen mix|packaged|fried|as_sold|520|13|45|32|6|3|900|LABEL_TYPICAL|estimate|low||handful:30|nimko;namkeen;bombay mix
+popcorn|Popcorn, air-popped|sweets-snacks|other|as_sold|387|12.9|77.8|4.5|14.5|0.9|8|USDA_SR|reference|high||cup:8|popcorn;makai dana
+dark-chocolate|Dark chocolate (70–85%)|sweets-snacks|other|as_sold|598|7.8|45.9|42.6|10.9|24|20|USDA_SR|reference|high||piece:10|dark chocolate
+milk-chocolate|Milk chocolate|sweets-snacks|other|as_sold|535|7.7|59.4|29.7|3.4|51.5|79|USDA_SR|reference|high||piece:10|chocolate;dairy milk
+cake-plain|Cake, plain sponge|sweets-snacks|baked|as_sold|370|5.5|52|15.5|1|32|300|NL_RECIPE|estimate|low||slice:60|cake;sponge cake
+protein-bar|Protein bar (typical)|packaged|prepared|as_sold|360|25|42|11|8|15|250|LABEL_TYPICAL|estimate|low||piece:60|protein bar
+granola-bar|Granola bar|packaged|baked|as_sold|471|10.1|64.4|19.8|5.3|29|294|USDA_SR|reference|medium||piece:25|granola bar;cereal bar
+chai|Doodh pati chai (milk tea with sugar)|beverages|prepared|as_sold|60|1.8|8.5|2.1|0|8|25|NL_RECIPE|estimate|medium|1.03|cup:150|chai;tea;doodh patti;milk tea
+tea-black|Tea, black, unsweetened|beverages|prepared|as_sold|1|0|0.3|0|0|0|3|USDA_SR|reference|high|1|cup:240|black tea;green tea;qehwa;kahwa
+coffee-black|Coffee, black|beverages|prepared|as_sold|1|0.1|0|0|0|0|2|USDA_SR|reference|high|1|cup:240|coffee;black coffee;americano
+latte|Latte (whole milk)|beverages|prepared|as_sold|56|3|4.6|2.9|0|4.6|40|USDA_SR|reference|medium|1.03|cup:240|latte;cappuccino;milk coffee
+cola|Cola|beverages|other|as_sold|42|0|10.6|0|0|10.6|4|USDA_SR|reference|high|1.04|can:343|coke;pepsi;soft drink;cold drink
+orange-juice|Orange juice|beverages|other|as_sold|45|0.7|10.4|0.2|0.2|8.4|1|USDA_SR|reference|high|1.04|glass:250|orange juice;malta juice
+mango-juice|Mango nectar / juice drink|beverages|other|as_sold|51|0.1|13.1|0.1|0.3|12.5|5|USDA_SR|reference|medium|1.05|glass:250;packet:200|mango juice;frooto;mango nectar
+sugarcane-juice|Sugarcane juice|beverages|other|as_sold|60|0.2|15|0.1|0|14|5|NL_RECIPE|estimate|low|1.05|glass:300|ganne ka ras;sugarcane juice;roh
+coconut-water|Coconut water|beverages|other|as_sold|19|0.7|3.7|0.2|1.1|2.6|105|USDA_SR|reference|high|1.02|glass:240|coconut water;nariyal pani
+energy-drink|Energy drink|beverages|other|as_sold|45|0|11|0|0|11|80|LABEL_TYPICAL|estimate|medium|1.04|can:255|red bull;sting;energy drink
+milkshake-banana|Banana milkshake|beverages|prepared|as_sold|90|3|14|2.6|0.7|12|40|NL_RECIPE|estimate|medium|1.05|glass:300|banana shake;milkshake
+water|Water|beverages|other|as_sold|0|0|0|0|0|0|0|USDA_SR|reference|high|1|glass:250|pani;water
+jam|Jam / fruit preserve|packaged|prepared|as_sold|278|0.4|68.9|0.1|1.1|48.5|32|USDA_SR|reference|high||tbsp:20|jam;murabba
+hazelnut-spread|Chocolate hazelnut spread|packaged|prepared|as_sold|539|6.3|57.5|30.9|3.4|56.3|41|LABEL_TYPICAL|estimate|medium||tbsp:19|nutella;chocolate spread
+sausage-chicken|Chicken sausage (typical)|packaged|prepared|as_sold|230|14|4|18|0|1|800|LABEL_TYPICAL|estimate|low||piece:40|sausage;chicken sausage

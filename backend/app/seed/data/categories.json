@@ -1,0 +1,7 @@
+[
+  ["meat-poultry", "Meat & poultry"], ["fish-seafood", "Fish & seafood"], ["eggs", "Eggs"], ["dairy", "Dairy"],
+  ["legumes", "Daal & legumes"], ["grains", "Rice & grains"], ["breads", "Breads"], ["pasta-cereals", "Pasta, noodles & cereals"],
+  ["flours", "Flours"], ["vegetables", "Vegetables"], ["fruits", "Fruits"], ["nuts-seeds", "Nuts & seeds"],
+  ["oils-fats", "Oils & fats"], ["spices-condiments", "Spices, sweeteners & condiments"], ["desi-dishes", "Pakistani & South Asian dishes"],
+  ["fast-food", "Fast food & street food"], ["sweets-snacks", "Sweets & snacks"], ["beverages", "Beverages"], ["packaged", "Packaged foods"]
+]

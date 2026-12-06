@@ -1,0 +1,8 @@
+[
+  {"code": "sodium_mg", "name": "Sodium", "unit": "mg", "position": 1},
+  {"code": "sat_fat_g", "name": "Saturated fat", "unit": "g", "position": 2},
+  {"code": "cholesterol_mg", "name": "Cholesterol", "unit": "mg", "position": 3},
+  {"code": "potassium_mg", "name": "Potassium", "unit": "mg", "position": 4},
+  {"code": "calcium_mg", "name": "Calcium", "unit": "mg", "position": 5},
+  {"code": "iron_mg", "name": "Iron", "unit": "mg", "position": 6}
+]

@@ -1,0 +1,20 @@
+# Local Postgres for development & tests. In production point DATABASE_URL at Supabase.
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: nutriloop-db
+    environment:
+      POSTGRES_USER: nutriloop
+      POSTGRES_PASSWORD: nutriloop
+      POSTGRES_DB: nutriloop
+    ports:
+      - "5433:5432"
+    volumes:
+      - nutriloop-pg:/var/lib/postgresql/data
+      - ./backend/scripts/init-test-db.sql:/docker-entrypoint-initdb.d/init-test-db.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nutriloop"]
+      interval: 3s
+      retries: 20
+volumes:
+  nutriloop-pg:
